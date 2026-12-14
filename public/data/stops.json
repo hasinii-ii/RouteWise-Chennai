@@ -1,0 +1,5588 @@
+{
+  "10467": {
+    "stop_id": "10467",
+    "stop_name": "Madhavaram Bus Depot",
+    "stop_lat": 13.132,
+    "stop_lon": 80.23708
+  },
+  "9734": {
+    "stop_id": "9734",
+    "stop_name": "Periyamedu",
+    "stop_lat": 13.08393,
+    "stop_lon": 80.27044
+  },
+  "10470": {
+    "stop_id": "10470",
+    "stop_name": "Madhavaram Bus Depot",
+    "stop_lat": 13.13241,
+    "stop_lon": 80.2369
+  },
+  "10496": {
+    "stop_id": "10496",
+    "stop_name": "Tollgate",
+    "stop_lat": 13.14446,
+    "stop_lon": 80.29698
+  },
+  "8929": {
+    "stop_id": "8929",
+    "stop_name": "Alandur Depot",
+    "stop_lat": 12.99719,
+    "stop_lon": 80.1906
+  },
+  "6945": {
+    "stop_id": "6945",
+    "stop_name": "Peravallur",
+    "stop_lat": 13.11603,
+    "stop_lon": 80.2318
+  },
+  "5292": {
+    "stop_id": "5292",
+    "stop_name": "Vyasarpadi Sathiyamoorthy Nagar",
+    "stop_lat": 13.11957,
+    "stop_lon": 80.26583
+  },
+  "10890": {
+    "stop_id": "10890",
+    "stop_name": "Cement Road",
+    "stop_lat": 12.99568,
+    "stop_lon": 80.18911
+  },
+  "9919": {
+    "stop_id": "9919",
+    "stop_name": "Ambattur Industrial Estate",
+    "stop_lat": 13.09931,
+    "stop_lon": 80.17033
+  },
+  "5613": {
+    "stop_id": "5613",
+    "stop_name": "Icf",
+    "stop_lat": 13.10035,
+    "stop_lon": 80.21584
+  },
+  "5669": {
+    "stop_id": "5669",
+    "stop_name": "Icf",
+    "stop_lat": 13.10009,
+    "stop_lon": 80.21555
+  },
+  "5616": {
+    "stop_id": "5616",
+    "stop_name": "Joint Office",
+    "stop_lat": 13.09983,
+    "stop_lon": 80.22991
+  },
+  "5614": {
+    "stop_id": "5614",
+    "stop_name": "Kambar Arangam",
+    "stop_lat": 13.09933,
+    "stop_lon": 80.21976
+  },
+  "9194": {
+    "stop_id": "9194",
+    "stop_name": "Pattur Koot Road",
+    "stop_lat": 13.02682,
+    "stop_lon": 80.11054
+  },
+  "7681": {
+    "stop_id": "7681",
+    "stop_name": "Redhills Market",
+    "stop_lat": 13.18922,
+    "stop_lon": 80.18757
+  },
+  "7687": {
+    "stop_id": "7687",
+    "stop_name": "Redhills Market",
+    "stop_lat": 13.18974,
+    "stop_lon": 80.1874
+  },
+  "5913": {
+    "stop_id": "5913",
+    "stop_name": "Adyar Depot",
+    "stop_lat": 12.9991,
+    "stop_lon": 80.25638
+  },
+  "5910": {
+    "stop_id": "5910",
+    "stop_name": "Adyar Depot",
+    "stop_lat": 12.9988,
+    "stop_lon": 80.25588
+  },
+  "5820": {
+    "stop_id": "5820",
+    "stop_name": "Foreshore Estate Bus Stop",
+    "stop_lat": 13.02537,
+    "stop_lon": 80.27482
+  },
+  "9768": {
+    "stop_id": "9768",
+    "stop_name": "Paruthipattu Road Junction",
+    "stop_lat": 13.08685,
+    "stop_lon": 80.10853
+  },
+  "9613": {
+    "stop_id": "9613",
+    "stop_name": "Mettukulam",
+    "stop_lat": 13.07404,
+    "stop_lon": 80.19233
+  },
+  "9430": {
+    "stop_id": "9430",
+    "stop_name": "Bsnl Exchange",
+    "stop_lat": 13.04958,
+    "stop_lon": 80.08898
+  },
+  "6985": {
+    "stop_id": "6985",
+    "stop_name": "S R B Colony",
+    "stop_lat": 13.11858,
+    "stop_lon": 80.22616
+  },
+  "7343": {
+    "stop_id": "7343",
+    "stop_name": "Madhavaram Rountana",
+    "stop_lat": 13.14403,
+    "stop_lon": 80.22108
+  },
+  "7277": {
+    "stop_id": "7277",
+    "stop_name": "Kalpana Lamps",
+    "stop_lat": 13.13881,
+    "stop_lon": 80.22788
+  },
+  "9512": {
+    "stop_id": "9512",
+    "stop_name": "Triplicane Post Office",
+    "stop_lat": 13.06055,
+    "stop_lon": 80.27425
+  },
+  "5909": {
+    "stop_id": "5909",
+    "stop_name": "Jayanthi Theatre",
+    "stop_lat": 12.98872,
+    "stop_lon": 80.25585
+  },
+  "8921": {
+    "stop_id": "8921",
+    "stop_name": "Vannandurai",
+    "stop_lat": 12.99621,
+    "stop_lon": 80.26276
+  },
+  "5760": {
+    "stop_id": "5760",
+    "stop_name": "Adyar Signal",
+    "stop_lat": 13.00716,
+    "stop_lon": 80.25884
+  },
+  "9408": {
+    "stop_id": "9408",
+    "stop_name": "Bharathirajaa Hospital",
+    "stop_lat": 13.0477,
+    "stop_lon": 80.2451
+  },
+  "5759": {
+    "stop_id": "5759",
+    "stop_name": "Arunachalapuram",
+    "stop_lat": 13.00878,
+    "stop_lon": 80.25924
+  },
+  "10251": {
+    "stop_id": "10251",
+    "stop_name": "Gemini P H Or U S I S",
+    "stop_lat": 13.05268,
+    "stop_lon": 80.25099
+  },
+  "7054": {
+    "stop_id": "7054",
+    "stop_name": "Mani Koondu",
+    "stop_lat": 13.12234,
+    "stop_lon": 80.28688
+  },
+  "9806": {
+    "stop_id": "9806",
+    "stop_name": "Lone Square",
+    "stop_lat": 13.09082,
+    "stop_lon": 80.28559
+  },
+  "106": {
+    "stop_id": "106",
+    "stop_name": "Pf Office",
+    "stop_lat": 13.04921,
+    "stop_lon": 80.26438
+  },
+  "9465": {
+    "stop_id": "9465",
+    "stop_name": "Meenakshi College",
+    "stop_lat": 13.0541,
+    "stop_lon": 80.22792
+  },
+  "9057": {
+    "stop_id": "9057",
+    "stop_name": "Cipet",
+    "stop_lat": 13.0146,
+    "stop_lon": 80.20477
+  },
+  "9394": {
+    "stop_id": "9394",
+    "stop_name": "Virugambakkam",
+    "stop_lat": 13.04668,
+    "stop_lon": 80.19157
+  },
+  "33": {
+    "stop_id": "33",
+    "stop_name": "Commissioner Office",
+    "stop_lat": 13.07396,
+    "stop_lon": 80.26174
+  },
+  "5917": {
+    "stop_id": "5917",
+    "stop_name": "Queen Marys College",
+    "stop_lat": 13.04586,
+    "stop_lon": 80.28021
+  },
+  "5635": {
+    "stop_id": "5635",
+    "stop_name": "Avm Rajeshwari Thirumana Mandapam",
+    "stop_lat": 13.04473,
+    "stop_lon": 80.26521
+  },
+  "10948": {
+    "stop_id": "10948",
+    "stop_name": "Udhyam Theater / Ashok Pillar",
+    "stop_lat": 13.03502,
+    "stop_lon": 80.21116
+  },
+  "908": {
+    "stop_id": "908",
+    "stop_name": "Chellammal College",
+    "stop_lat": 13.01215,
+    "stop_lon": 80.22034
+  },
+  "9455": {
+    "stop_id": "9455",
+    "stop_name": "Meersahibpet Market",
+    "stop_lat": 13.05341,
+    "stop_lon": 80.2686
+  },
+  "9541": {
+    "stop_id": "9541",
+    "stop_name": "Maduravoyal Post Office",
+    "stop_lat": 13.06427,
+    "stop_lon": 80.17158
+  },
+  "10994": {
+    "stop_id": "10994",
+    "stop_name": "Ashok Nagar",
+    "stop_lat": 13.0319,
+    "stop_lon": 80.21111
+  },
+  "11136": {
+    "stop_id": "11136",
+    "stop_name": "Chrompet Govt. Hospital",
+    "stop_lat": 12.94328,
+    "stop_lon": 80.1337
+  },
+  "10997": {
+    "stop_id": "10997",
+    "stop_name": "Chetpet Signal",
+    "stop_lat": 13.06955,
+    "stop_lon": 80.24342
+  },
+  "10998": {
+    "stop_id": "10998",
+    "stop_name": "Chetpet Signal",
+    "stop_lat": 13.0693,
+    "stop_lon": 80.24353
+  },
+  "5924": {
+    "stop_id": "5924",
+    "stop_name": "Yellow Pages",
+    "stop_lat": 13.04452,
+    "stop_lon": 80.26905
+  },
+  "4711": {
+    "stop_id": "4711",
+    "stop_name": "Vadapalani Thiru Nagar",
+    "stop_lat": 13.05742,
+    "stop_lon": 80.2113
+  },
+  "4712": {
+    "stop_id": "4712",
+    "stop_name": "Vadapalani Thiru Nagar",
+    "stop_lat": 13.05791,
+    "stop_lon": 80.21166
+  },
+  "9244": {
+    "stop_id": "9244",
+    "stop_name": "Ashok Nagar 11th Avenue",
+    "stop_lat": 13.0317,
+    "stop_lon": 80.21259
+  },
+  "48": {
+    "stop_id": "48",
+    "stop_name": "K.K.Nagar E.S.I Hospital",
+    "stop_lat": 13.0355,
+    "stop_lon": 80.20838
+  },
+  "49": {
+    "stop_id": "49",
+    "stop_name": "K.K.Nagar E.S.I Hospital",
+    "stop_lat": 13.03522,
+    "stop_lon": 80.20863
+  },
+  "5764": {
+    "stop_id": "5764",
+    "stop_name": "Raj Bhavan Quarters",
+    "stop_lat": 13.01056,
+    "stop_lon": 80.22519
+  },
+  "8500": {
+    "stop_id": "8500",
+    "stop_name": "Chromepet Ponds Company",
+    "stop_lat": 12.96152,
+    "stop_lon": 80.14613
+  },
+  "6032": {
+    "stop_id": "6032",
+    "stop_name": "Paranur",
+    "stop_lat": 12.73816,
+    "stop_lon": 79.9886
+  },
+  "9604": {
+    "stop_id": "9604",
+    "stop_name": "Simpsons Chintadripet",
+    "stop_lat": 13.073,
+    "stop_lon": 80.27365
+  },
+  "11019": {
+    "stop_id": "11019",
+    "stop_name": "Kolathur Anna Statue",
+    "stop_lat": 13.1205,
+    "stop_lon": 80.22434
+  },
+  "2846": {
+    "stop_id": "2846",
+    "stop_name": "Moolakothalam",
+    "stop_lat": 13.10469,
+    "stop_lon": 80.2758
+  },
+  "9807": {
+    "stop_id": "9807",
+    "stop_name": "Lone Square",
+    "stop_lat": 13.09107,
+    "stop_lon": 80.28574
+  },
+  "9809": {
+    "stop_id": "9809",
+    "stop_name": "Choolai Rountana",
+    "stop_lat": 13.09129,
+    "stop_lon": 80.26931
+  },
+  "9309": {
+    "stop_id": "9309",
+    "stop_name": "Postal Colony",
+    "stop_lat": 13.03661,
+    "stop_lon": 80.22075
+  },
+  "9636": {
+    "stop_id": "9636",
+    "stop_name": "Pachaiyappas College",
+    "stop_lat": 13.07607,
+    "stop_lon": 80.23465
+  },
+  "9449": {
+    "stop_id": "9449",
+    "stop_name": "Ice House Police Station",
+    "stop_lat": 13.05257,
+    "stop_lon": 80.27436
+  },
+  "9912": {
+    "stop_id": "9912",
+    "stop_name": "Puliyanthopu Tb Hospital",
+    "stop_lat": 13.099,
+    "stop_lon": 80.26389
+  },
+  "9634": {
+    "stop_id": "9634",
+    "stop_name": "T N Sports Authority",
+    "stop_lat": 13.07562,
+    "stop_lon": 80.25866
+  },
+  "4940": {
+    "stop_id": "4940",
+    "stop_name": "Vadapalani",
+    "stop_lat": 13.04634,
+    "stop_lon": 80.21242
+  },
+  "6848": {
+    "stop_id": "6848",
+    "stop_name": "Perambur Church",
+    "stop_lat": 13.10897,
+    "stop_lon": 80.24181
+  },
+  "6758": {
+    "stop_id": "6758",
+    "stop_name": "Clive Battery",
+    "stop_lat": 13.099,
+    "stop_lon": 80.29374
+  },
+  "6490": {
+    "stop_id": "6490",
+    "stop_name": "Vandalur Gate",
+    "stop_lat": 12.89346,
+    "stop_lon": 80.08633
+  },
+  "6553": {
+    "stop_id": "6553",
+    "stop_name": "Perungalattur",
+    "stop_lat": 12.90556,
+    "stop_lon": 80.09607
+  },
+  "6795": {
+    "stop_id": "6795",
+    "stop_name": "Bharathi Arts College",
+    "stop_lat": 13.10327,
+    "stop_lon": 80.28705
+  },
+  "8398": {
+    "stop_id": "8398",
+    "stop_name": "Kamatchi Hospital",
+    "stop_lat": 12.94879,
+    "stop_lon": 80.208
+  },
+  "10083": {
+    "stop_id": "10083",
+    "stop_name": "Chennai One It Sez",
+    "stop_lat": 12.95012,
+    "stop_lon": 80.23269
+  },
+  "8501": {
+    "stop_id": "8501",
+    "stop_name": "Ponds Company",
+    "stop_lat": 12.96168,
+    "stop_lon": 80.14592
+  },
+  "2819": {
+    "stop_id": "2819",
+    "stop_name": "Mmda Colony Road Junction",
+    "stop_lat": 13.06514,
+    "stop_lon": 80.21101
+  },
+  "1": {
+    "stop_id": "1",
+    "stop_name": "K.K.Nagar",
+    "stop_lat": 13.03563,
+    "stop_lon": 80.2057
+  },
+  "9456": {
+    "stop_id": "9456",
+    "stop_name": "Meersahibpet Market",
+    "stop_lat": 13.05349,
+    "stop_lon": 80.26899
+  },
+  "9821": {
+    "stop_id": "9821",
+    "stop_name": "Natraj Theatre",
+    "stop_lat": 13.09275,
+    "stop_lon": 80.26917
+  },
+  "9440": {
+    "stop_id": "9440",
+    "stop_name": "Poonamallee",
+    "stop_lat": 13.05087,
+    "stop_lon": 80.09372
+  },
+  "7130": {
+    "stop_id": "7130",
+    "stop_name": "Oragadam",
+    "stop_lat": 13.12684,
+    "stop_lon": 80.15367
+  },
+  "135": {
+    "stop_id": "135",
+    "stop_name": "Thiruvalluvar Statue",
+    "stop_lat": 13.04158,
+    "stop_lon": 80.26811
+  },
+  "9988": {
+    "stop_id": "9988",
+    "stop_name": "Urapakkam Or Ananthavalli School",
+    "stop_lat": 12.86214,
+    "stop_lon": 80.07323
+  },
+  "5821": {
+    "stop_id": "5821",
+    "stop_name": "Poonamallee Bus Terminus",
+    "stop_lat": 13.05183,
+    "stop_lon": 80.09491
+  },
+  "8558": {
+    "stop_id": "8558",
+    "stop_name": "Sriperumbudur Bus Terminal",
+    "stop_lat": 12.96633,
+    "stop_lon": 79.94468
+  },
+  "10931": {
+    "stop_id": "10931",
+    "stop_name": "Toll Gate Terminus",
+    "stop_lat": 13.14361,
+    "stop_lon": 80.29673
+  },
+  "5981": {
+    "stop_id": "5981",
+    "stop_name": "Chengalpattu Old Bus Terminal",
+    "stop_lat": 12.69703,
+    "stop_lon": 79.97698
+  },
+  "5925": {
+    "stop_id": "5925",
+    "stop_name": "Iyyappanthangal Bus Terminus",
+    "stop_lat": 13.03753,
+    "stop_lon": 80.13477
+  },
+  "6681": {
+    "stop_id": "6681",
+    "stop_name": "Tambaram Railway Station",
+    "stop_lat": 12.92546,
+    "stop_lon": 80.11695
+  },
+  "8785": {
+    "stop_id": "8785",
+    "stop_name": "Meeanambakkam International Airport",
+    "stop_lat": 12.98689,
+    "stop_lon": 80.17564
+  },
+  "11089": {
+    "stop_id": "11089",
+    "stop_name": "Besant Nagar / Besant Beach",
+    "stop_lat": 13.00111,
+    "stop_lon": 80.26738
+  },
+  "11090": {
+    "stop_id": "11090",
+    "stop_name": "Shankara Nethralaya",
+    "stop_lat": 13.0674,
+    "stop_lon": 80.25041
+  },
+  "11091": {
+    "stop_id": "11091",
+    "stop_name": "Guild of Service",
+    "stop_lat": 13.07138,
+    "stop_lon": 80.25363
+  },
+  "11094": {
+    "stop_id": "11094",
+    "stop_name": "EGMORE WOMEN HOSPITAL (TOWARDS Broadway )",
+    "stop_lat": 13.07136,
+    "stop_lon": 80.25888
+  },
+  "82": {
+    "stop_id": "82",
+    "stop_name": "Mgr Central Railway Station",
+    "stop_lat": 13.08173,
+    "stop_lon": 80.27532
+  },
+  "6748": {
+    "stop_id": "6748",
+    "stop_name": "Tambaram Sanatorium B.T",
+    "stop_lat": 12.93694,
+    "stop_lon": 80.12771
+  },
+  "9164": {
+    "stop_id": "9164",
+    "stop_name": "Saidapet",
+    "stop_lat": 13.02267,
+    "stop_lon": 80.22699
+  },
+  "5785": {
+    "stop_id": "5785",
+    "stop_name": "Chinnamalai Or Saidapet Court",
+    "stop_lat": 13.01364,
+    "stop_lon": 80.22658
+  },
+  "5823": {
+    "stop_id": "5823",
+    "stop_name": "Thiyagarayanagar Terminus",
+    "stop_lat": 13.03467,
+    "stop_lon": 80.23001
+  },
+  "8424": {
+    "stop_id": "8424",
+    "stop_name": "Chromepet",
+    "stop_lat": 12.95166,
+    "stop_lon": 80.14043
+  },
+  "10378": {
+    "stop_id": "10378",
+    "stop_name": "Vallalar Nagar BT",
+    "stop_lat": 13.10574,
+    "stop_lon": 80.28038
+  },
+  "8723": {
+    "stop_id": "8723",
+    "stop_name": "Anakaputhur Higher Secondary School",
+    "stop_lat": 12.98081,
+    "stop_lon": 80.12923
+  },
+  "5677": {
+    "stop_id": "5677",
+    "stop_name": "Thomas Munro Statue",
+    "stop_lat": 13.07592,
+    "stop_lon": 80.27878
+  },
+  "10465": {
+    "stop_id": "10465",
+    "stop_name": "Tondiarpet Bus Depot",
+    "stop_lat": 13.13192,
+    "stop_lon": 80.29215
+  },
+  "5743": {
+    "stop_id": "5743",
+    "stop_name": "D.L.F.",
+    "stop_lat": 13.02382,
+    "stop_lon": 80.17891
+  },
+  "5748": {
+    "stop_id": "5748",
+    "stop_name": "Egmore Railway Station - South",
+    "stop_lat": 13.07788,
+    "stop_lon": 80.26215
+  },
+  "5772": {
+    "stop_id": "5772",
+    "stop_name": "Mugalivakkam",
+    "stop_lat": 13.02944,
+    "stop_lon": 80.16838
+  },
+  "1465": {
+    "stop_id": "1465",
+    "stop_name": "Guindy Railway Station",
+    "stop_lat": 13.00824,
+    "stop_lon": 80.21334
+  },
+  "6296": {
+    "stop_id": "6296",
+    "stop_name": "Guduvancheri Bus Terminus",
+    "stop_lat": 12.84489,
+    "stop_lon": 80.06168
+  },
+  "5816": {
+    "stop_id": "5816",
+    "stop_name": "Foreshore Estate Bus Terminus",
+    "stop_lat": 13.02265,
+    "stop_lon": 80.27631
+  },
+  "11145": {
+    "stop_id": "11145",
+    "stop_name": "Aadhithanar salai - Pudupet",
+    "stop_lat": 13.07153,
+    "stop_lon": 80.26468
+  },
+  "5639": {
+    "stop_id": "5639",
+    "stop_name": "Santhome Church",
+    "stop_lat": 13.03289,
+    "stop_lon": 80.27755
+  },
+  "5929": {
+    "stop_id": "5929",
+    "stop_name": "Chinthathripet Railway Station",
+    "stop_lat": 13.07459,
+    "stop_lon": 80.27341
+  },
+  "1462": {
+    "stop_id": "1462",
+    "stop_name": "Guindy M K N Salai",
+    "stop_lat": 13.00726,
+    "stop_lon": 80.20972
+  },
+  "8566": {
+    "stop_id": "8566",
+    "stop_name": "Pallavaram",
+    "stop_lat": 12.96753,
+    "stop_lon": 80.14898
+  },
+  "5776": {
+    "stop_id": "5776",
+    "stop_name": "Iyappanthangal",
+    "stop_lat": 13.03716,
+    "stop_lon": 80.1387
+  },
+  "8847": {
+    "stop_id": "8847",
+    "stop_name": "Guru Nanak College",
+    "stop_lat": 12.9908,
+    "stop_lon": 80.22025
+  },
+  "7186": {
+    "stop_id": "7186",
+    "stop_name": "Pudur",
+    "stop_lat": 13.13092,
+    "stop_lon": 80.15928
+  },
+  "4848": {
+    "stop_id": "4848",
+    "stop_name": "Triplicane",
+    "stop_lat": 13.058,
+    "stop_lon": 80.27843
+  },
+  "10945": {
+    "stop_id": "10945",
+    "stop_name": "Koyambedu School",
+    "stop_lat": 13.07401,
+    "stop_lon": 80.20037
+  },
+  "7417": {
+    "stop_id": "7417",
+    "stop_name": "Kathirvedu Bypass",
+    "stop_lat": 13.15315,
+    "stop_lon": 80.20825
+  },
+  "9249": {
+    "stop_id": "9249",
+    "stop_name": "Mangadu",
+    "stop_lat": 13.03183,
+    "stop_lon": 80.11108
+  },
+  "9343": {
+    "stop_id": "9343",
+    "stop_name": "Ashok Nagar Canara Bank",
+    "stop_lat": 13.04019,
+    "stop_lon": 80.21257
+  },
+  "9453": {
+    "stop_id": "9453",
+    "stop_name": "Ice House Police Station",
+    "stop_lat": 13.05281,
+    "stop_lon": 80.27371
+  },
+  "9669": {
+    "stop_id": "9669",
+    "stop_name": "Dasaprakash",
+    "stop_lat": 13.07873,
+    "stop_lon": 80.25356
+  },
+  "18": {
+    "stop_id": "18",
+    "stop_name": "Ajantha",
+    "stop_lat": 13.04715,
+    "stop_lon": 80.26623
+  },
+  "11110": {
+    "stop_id": "11110",
+    "stop_name": "Mannady",
+    "stop_lat": 13.09581,
+    "stop_lon": 80.28632
+  },
+  "11192": {
+    "stop_id": "11192",
+    "stop_name": "Annasquare",
+    "stop_lat": 13.06658,
+    "stop_lon": 80.28412
+  },
+  "6344": {
+    "stop_id": "6344",
+    "stop_name": "Palakka Company",
+    "stop_lat": 12.85696,
+    "stop_lon": 80.07002
+  },
+  "7240": {
+    "stop_id": "7240",
+    "stop_name": "Lakshmi Amman Kovil",
+    "stop_lat": 13.13513,
+    "stop_lon": 80.29313
+  },
+  "154": {
+    "stop_id": "154",
+    "stop_name": "Thousand Light Or Us Embassy",
+    "stop_lat": 13.05361,
+    "stop_lon": 80.25297
+  },
+  "1048": {
+    "stop_id": "1048",
+    "stop_name": "Concorde Or Chellammal College",
+    "stop_lat": 13.01186,
+    "stop_lon": 80.22195
+  },
+  "26": {
+    "stop_id": "26",
+    "stop_name": "Ashok Pillar",
+    "stop_lat": 13.03354,
+    "stop_lon": 80.21209
+  },
+  "5627": {
+    "stop_id": "5627",
+    "stop_name": "Saidapet Veterinary Hospital Or Raja Hostel",
+    "stop_lat": 13.02543,
+    "stop_lon": 80.22968
+  },
+  "6592": {
+    "stop_id": "6592",
+    "stop_name": "Irumbuliyur",
+    "stop_lat": 12.91653,
+    "stop_lon": 80.10583
+  },
+  "5931": {
+    "stop_id": "5931",
+    "stop_name": "Secretariat",
+    "stop_lat": 13.08076,
+    "stop_lon": 80.28825
+  },
+  "5561": {
+    "stop_id": "5561",
+    "stop_name": "West Kk Nagar Depot",
+    "stop_lat": 13.0442,
+    "stop_lon": 80.19361
+  },
+  "7200": {
+    "stop_id": "7200",
+    "stop_name": "Wireless Company",
+    "stop_lat": 13.13211,
+    "stop_lon": 80.16489
+  },
+  "9677": {
+    "stop_id": "9677",
+    "stop_name": "Y W C A",
+    "stop_lat": 13.07954,
+    "stop_lon": 80.25977
+  },
+  "5676": {
+    "stop_id": "5676",
+    "stop_name": "Collector Nagar",
+    "stop_lat": 13.08788,
+    "stop_lon": 80.18893
+  },
+  "5675": {
+    "stop_id": "5675",
+    "stop_name": "T S Krishna Nagar",
+    "stop_lat": 13.08811,
+    "stop_lon": 80.18379
+  },
+  "5737": {
+    "stop_id": "5737",
+    "stop_name": "Ramachandra Hospital",
+    "stop_lat": 13.03694,
+    "stop_lon": 80.14203
+  },
+  "5739": {
+    "stop_id": "5739",
+    "stop_name": "Porur Junction",
+    "stop_lat": 13.03465,
+    "stop_lon": 80.15653
+  },
+  "5537": {
+    "stop_id": "5537",
+    "stop_name": "Cross Road Toll Gate",
+    "stop_lat": 13.13922,
+    "stop_lon": 80.29483
+  },
+  "7275": {
+    "stop_id": "7275",
+    "stop_name": "Cross Road Toll Gate",
+    "stop_lat": 13.13875,
+    "stop_lon": 80.29449
+  },
+  "7203": {
+    "stop_id": "7203",
+    "stop_name": "Kallikuppam",
+    "stop_lat": 13.13227,
+    "stop_lon": 80.1719
+  },
+  "7214": {
+    "stop_id": "7214",
+    "stop_name": "Kallikuppam Tea Kadai Bus Stop",
+    "stop_lat": 13.1331,
+    "stop_lon": 80.17379
+  },
+  "132": {
+    "stop_id": "132",
+    "stop_name": "Sterling Road Chetpat",
+    "stop_lat": 13.06204,
+    "stop_lon": 80.24317
+  },
+  "7599": {
+    "stop_id": "7599",
+    "stop_name": "Sri Nallaghu Polytechnic College",
+    "stop_lat": 13.17838,
+    "stop_lon": 80.19479
+  },
+  "9991": {
+    "stop_id": "9991",
+    "stop_name": "Kilambakkam Bus Terminus",
+    "stop_lat": 12.87351,
+    "stop_lon": 80.07858
+  },
+  "6934": {
+    "stop_id": "6934",
+    "stop_name": "Kamarajar Salai",
+    "stop_lat": 13.11556,
+    "stop_lon": 80.23259
+  },
+  "5908": {
+    "stop_id": "5908",
+    "stop_name": "Thiruvanmiyur Bus Stand",
+    "stop_lat": 12.98695,
+    "stop_lon": 80.25929
+  },
+  "10428": {
+    "stop_id": "10428",
+    "stop_name": "Avadi Bus Terminus",
+    "stop_lat": 13.11966,
+    "stop_lon": 80.10169
+  },
+  "7166": {
+    "stop_id": "7166",
+    "stop_name": "Retteri Junction",
+    "stop_lat": 13.12987,
+    "stop_lon": 80.21429
+  },
+  "6807": {
+    "stop_id": "6807",
+    "stop_name": "Mettupalayam Pearmbur",
+    "stop_lat": 13.10492,
+    "stop_lon": 80.25312
+  },
+  "6816": {
+    "stop_id": "6816",
+    "stop_name": "Vasantham Nagar",
+    "stop_lat": 13.10587,
+    "stop_lon": 80.10836
+  },
+  "38": {
+    "stop_id": "38",
+    "stop_name": "D P I",
+    "stop_lat": 13.06756,
+    "stop_lon": 80.25357
+  },
+  "7178": {
+    "stop_id": "7178",
+    "stop_name": "Vaishnavi Nagar",
+    "stop_lat": 13.13036,
+    "stop_lon": 80.12554
+  },
+  "6244": {
+    "stop_id": "6244",
+    "stop_name": "Thailavaram",
+    "stop_lat": 12.83098,
+    "stop_lon": 80.04591
+  },
+  "5765": {
+    "stop_id": "5765",
+    "stop_name": "City Centre Or Kalyani Hospital",
+    "stop_lat": 13.04385,
+    "stop_lon": 80.27225
+  },
+  "5622": {
+    "stop_id": "5622",
+    "stop_name": "Motcham Aysha Hospital Or Motcham Theatre",
+    "stop_lat": 13.08488,
+    "stop_lon": 80.25017
+  },
+  "6109": {
+    "stop_id": "6109",
+    "stop_name": "Stange",
+    "stop_lat": 12.78961,
+    "stop_lon": 80.01691
+  },
+  "6112": {
+    "stop_id": "6112",
+    "stop_name": "Stange",
+    "stop_lat": 12.79053,
+    "stop_lon": 80.017
+  },
+  "6103": {
+    "stop_id": "6103",
+    "stop_name": "Ford",
+    "stop_lat": 12.78677,
+    "stop_lon": 80.01515
+  },
+  "6055": {
+    "stop_id": "6055",
+    "stop_name": "Singaperumal Kovil",
+    "stop_lat": 12.76136,
+    "stop_lon": 80.00344
+  },
+  "11158": {
+    "stop_id": "11158",
+    "stop_name": "Royapuram terminus",
+    "stop_lat": 13.10212,
+    "stop_lon": 80.29424
+  },
+  "11159": {
+    "stop_id": "11159",
+    "stop_name": "Island ground Terminus",
+    "stop_lat": 13.07826,
+    "stop_lon": 80.28144
+  },
+  "83": {
+    "stop_id": "83",
+    "stop_name": "Mgr Central Or Rajiv Gandhi Government General Hospital",
+    "stop_lat": 13.0818,
+    "stop_lon": 80.2768
+  },
+  "5612": {
+    "stop_id": "5612",
+    "stop_name": "Icf Annexe",
+    "stop_lat": 13.10158,
+    "stop_lon": 80.21253
+  },
+  "5617": {
+    "stop_id": "5617",
+    "stop_name": "Noor Hotel",
+    "stop_lat": 13.09853,
+    "stop_lon": 80.23526
+  },
+  "5621": {
+    "stop_id": "5621",
+    "stop_name": "Medavakkam Kellys",
+    "stop_lat": 13.08849,
+    "stop_lon": 80.24192
+  },
+  "6383": {
+    "stop_id": "6383",
+    "stop_name": "Urappakam",
+    "stop_lat": 12.8668,
+    "stop_lon": 80.07514
+  },
+  "6395": {
+    "stop_id": "6395",
+    "stop_name": "Mathur",
+    "stop_lat": 12.87087,
+    "stop_lon": 79.9375
+  },
+  "5734": {
+    "stop_id": "5734",
+    "stop_name": "Kattupakkam",
+    "stop_lat": 13.04073,
+    "stop_lon": 80.12859
+  },
+  "6443": {
+    "stop_id": "6443",
+    "stop_name": "Vallakottai",
+    "stop_lat": 12.88318,
+    "stop_lon": 79.9356
+  },
+  "8414": {
+    "stop_id": "8414",
+    "stop_name": "Nagathamman Temple",
+    "stop_lat": 12.9494,
+    "stop_lon": 80.23995
+  },
+  "3889": {
+    "stop_id": "3889",
+    "stop_name": "Ramalingapuram Toll",
+    "stop_lat": 13.10914,
+    "stop_lon": 80.26726
+  },
+  "6905": {
+    "stop_id": "6905",
+    "stop_name": "Venus Theatre",
+    "stop_lat": 13.11358,
+    "stop_lon": 80.23568
+  },
+  "6957": {
+    "stop_id": "6957",
+    "stop_name": "Korukkupet Bus Stand",
+    "stop_lat": 13.11661,
+    "stop_lon": 80.2772
+  },
+  "6982": {
+    "stop_id": "6982",
+    "stop_name": "S R B Colony",
+    "stop_lat": 13.11849,
+    "stop_lon": 80.22606
+  },
+  "7456": {
+    "stop_id": "7456",
+    "stop_name": "Puzhal Camp",
+    "stop_lat": 13.15826,
+    "stop_lon": 80.20369
+  },
+  "8983": {
+    "stop_id": "8983",
+    "stop_name": "Maduvankarai",
+    "stop_lat": 13.0046,
+    "stop_lon": 80.21222
+  },
+  "9180": {
+    "stop_id": "9180",
+    "stop_name": "Moon Light",
+    "stop_lat": 13.0253,
+    "stop_lon": 80.17584
+  },
+  "9302": {
+    "stop_id": "9302",
+    "stop_name": "Retteri Gandhi Nagar",
+    "stop_lat": 13.0363,
+    "stop_lon": 80.14811
+  },
+  "9594": {
+    "stop_id": "9594",
+    "stop_name": "Nerkundram",
+    "stop_lat": 13.07151,
+    "stop_lon": 80.18549
+  },
+  "5558": {
+    "stop_id": "5558",
+    "stop_name": "Taj Hotel Or Uthamar Gandhi Salai",
+    "stop_lat": 13.06069,
+    "stop_lon": 80.24747
+  },
+  "10305": {
+    "stop_id": "10305",
+    "stop_name": "C.P.W.D Quarters",
+    "stop_lat": 13.08222,
+    "stop_lon": 80.19839
+  },
+  "25": {
+    "stop_id": "25",
+    "stop_name": "Ashok Pillar",
+    "stop_lat": 13.03513,
+    "stop_lon": 80.21088
+  },
+  "44": {
+    "stop_id": "44",
+    "stop_name": "Double Tank",
+    "stop_lat": 13.03857,
+    "stop_lon": 80.2015
+  },
+  "5538": {
+    "stop_id": "5538",
+    "stop_name": "Lakshmi Amman Koil",
+    "stop_lat": 13.13538,
+    "stop_lon": 80.29344
+  },
+  "40": {
+    "stop_id": "40",
+    "stop_name": "Data Udupi Hotel",
+    "stop_lat": 13.0368,
+    "stop_lon": 80.19844
+  },
+  "46": {
+    "stop_id": "46",
+    "stop_name": "Egmore Womens Hospital",
+    "stop_lat": 13.07192,
+    "stop_lon": 80.25936
+  },
+  "45": {
+    "stop_id": "45",
+    "stop_name": "Egmore Railway Station",
+    "stop_lat": 13.07736,
+    "stop_lon": 80.26128
+  },
+  "64": {
+    "stop_id": "64",
+    "stop_name": "Lic - Gp Road",
+    "stop_lat": 13.06541,
+    "stop_lon": 80.26762
+  },
+  "9269": {
+    "stop_id": "9269",
+    "stop_name": "Gopala Krishna Theatre",
+    "stop_lat": 13.03392,
+    "stop_lon": 80.16039
+  },
+  "5980": {
+    "stop_id": "5980",
+    "stop_name": "Chengalpattu Old Bus Terminal",
+    "stop_lat": 12.69694,
+    "stop_lon": 79.9767
+  },
+  "90": {
+    "stop_id": "90",
+    "stop_name": "Nagathamman Koil",
+    "stop_lat": 13.0441,
+    "stop_lon": 80.20896
+  },
+  "103": {
+    "stop_id": "103",
+    "stop_name": "Periyar Salai",
+    "stop_lat": 13.0534,
+    "stop_lon": 80.23682
+  },
+  "5995": {
+    "stop_id": "5995",
+    "stop_name": "Pulipakkam",
+    "stop_lat": 12.71144,
+    "stop_lon": 79.97903
+  },
+  "127": {
+    "stop_id": "127",
+    "stop_name": "Sivan Park",
+    "stop_lat": 13.04101,
+    "stop_lon": 80.2052
+  },
+  "126": {
+    "stop_id": "126",
+    "stop_name": "Sivan Park",
+    "stop_lat": 13.04103,
+    "stop_lon": 80.20513
+  },
+  "125": {
+    "stop_id": "125",
+    "stop_name": "Simpson",
+    "stop_lat": 13.07054,
+    "stop_lon": 80.27388
+  },
+  "122": {
+    "stop_id": "122",
+    "stop_name": "Shanthi Theatre",
+    "stop_lat": 13.06723,
+    "stop_lon": 80.27048
+  },
+  "124": {
+    "stop_id": "124",
+    "stop_name": "Simpson",
+    "stop_lat": 13.07111,
+    "stop_lon": 80.27401
+  },
+  "5997": {
+    "stop_id": "5997",
+    "stop_name": "Pulipakkam",
+    "stop_lat": 12.71154,
+    "stop_lon": 79.97877
+  },
+  "121": {
+    "stop_id": "121",
+    "stop_name": "Shanthi Theatre",
+    "stop_lat": 13.06775,
+    "stop_lon": 80.26893
+  },
+  "6007": {
+    "stop_id": "6007",
+    "stop_name": "Rajakulipettai",
+    "stop_lat": 12.71651,
+    "stop_lon": 79.98059
+  },
+  "6008": {
+    "stop_id": "6008",
+    "stop_name": "Rajakulipettai",
+    "stop_lat": 12.71685,
+    "stop_lon": 79.9809
+  },
+  "10797": {
+    "stop_id": "10797",
+    "stop_name": "Vallalar Nagar",
+    "stop_lat": 13.10603,
+    "stop_lon": 80.28007
+  },
+  "146": {
+    "stop_id": "146",
+    "stop_name": "Westly School",
+    "stop_lat": 13.05726,
+    "stop_lon": 80.26473
+  },
+  "6014": {
+    "stop_id": "6014",
+    "stop_name": "Paranur Toll Plaza",
+    "stop_lat": 12.72419,
+    "stop_lon": 79.98177
+  },
+  "6015": {
+    "stop_id": "6015",
+    "stop_name": "Paranur Toll Plaza",
+    "stop_lat": 12.72426,
+    "stop_lon": 79.982
+  },
+  "147": {
+    "stop_id": "147",
+    "stop_name": "Womens Christian College",
+    "stop_lat": 13.06796,
+    "stop_lon": 80.24832
+  },
+  "88": {
+    "stop_id": "88",
+    "stop_name": "Mylapore Tank",
+    "stop_lat": 13.034,
+    "stop_lon": 80.26794
+  },
+  "166": {
+    "stop_id": "166",
+    "stop_name": "Koyambedu Chathiram",
+    "stop_lat": 13.07158,
+    "stop_lon": 80.2027
+  },
+  "98": {
+    "stop_id": "98",
+    "stop_name": "Padma Shri School",
+    "stop_lat": 13.03886,
+    "stop_lon": 80.19953
+  },
+  "5546": {
+    "stop_id": "5546",
+    "stop_name": "Clive Battery",
+    "stop_lat": 13.09931,
+    "stop_lon": 80.29398
+  },
+  "6031": {
+    "stop_id": "6031",
+    "stop_name": "Paranur",
+    "stop_lat": 12.7381,
+    "stop_lon": 79.98825
+  },
+  "5547": {
+    "stop_id": "5547",
+    "stop_name": "Beach Station",
+    "stop_lat": 13.09407,
+    "stop_lon": 80.29228
+  },
+  "6048": {
+    "stop_id": "6048",
+    "stop_name": "Tirutheri",
+    "stop_lat": 12.75541,
+    "stop_lon": 80.00132
+  },
+  "6049": {
+    "stop_id": "6049",
+    "stop_name": "Tirutheri",
+    "stop_lat": 12.75594,
+    "stop_lon": 80.00197
+  },
+  "6054": {
+    "stop_id": "6054",
+    "stop_name": "Singaperumal Kovil",
+    "stop_lat": 12.76128,
+    "stop_lon": 80.00374
+  },
+  "6077": {
+    "stop_id": "6077",
+    "stop_name": "Keelkaranai",
+    "stop_lat": 12.77682,
+    "stop_lon": 80.01008
+  },
+  "6078": {
+    "stop_id": "6078",
+    "stop_name": "Keelkaranai",
+    "stop_lat": 12.77689,
+    "stop_lon": 80.01053
+  },
+  "4": {
+    "stop_id": "4",
+    "stop_name": "K.K.Nagar",
+    "stop_lat": 13.03586,
+    "stop_lon": 80.20545
+  },
+  "27": {
+    "stop_id": "27",
+    "stop_name": "Ayappan Kovil",
+    "stop_lat": 13.03924,
+    "stop_lon": 80.19715
+  },
+  "29": {
+    "stop_id": "29",
+    "stop_name": "Church Park School",
+    "stop_lat": 13.05433,
+    "stop_lon": 80.25382
+  },
+  "28": {
+    "stop_id": "28",
+    "stop_name": "Central Dental College",
+    "stop_lat": 13.08299,
+    "stop_lon": 80.28199
+  },
+  "53": {
+    "stop_id": "53",
+    "stop_name": "High Court",
+    "stop_lat": 13.08502,
+    "stop_lon": 80.28344
+  },
+  "62": {
+    "stop_id": "62",
+    "stop_name": "Liberty",
+    "stop_lat": 13.05398,
+    "stop_lon": 80.2273
+  },
+  "56": {
+    "stop_id": "56",
+    "stop_name": "Kamdar Nagar",
+    "stop_lat": 13.05374,
+    "stop_lon": 80.23499
+  },
+  "55": {
+    "stop_id": "55",
+    "stop_name": "Hotel Everest",
+    "stop_lat": 13.0807,
+    "stop_lon": 80.26777
+  },
+  "6104": {
+    "stop_id": "6104",
+    "stop_name": "Ford",
+    "stop_lat": 12.78704,
+    "stop_lon": 80.01503
+  },
+  "72": {
+    "stop_id": "72",
+    "stop_name": "M G R Nagar Market",
+    "stop_lat": 13.03641,
+    "stop_lon": 80.20144
+  },
+  "69": {
+    "stop_id": "69",
+    "stop_name": "M G R Nagar",
+    "stop_lat": 13.03715,
+    "stop_lon": 80.19603
+  },
+  "75": {
+    "stop_id": "75",
+    "stop_name": "Mandaveli Market",
+    "stop_lat": 13.02934,
+    "stop_lon": 80.26585
+  },
+  "85": {
+    "stop_id": "85",
+    "stop_name": "Munusamy Salai",
+    "stop_lat": 13.03884,
+    "stop_lon": 80.19293
+  },
+  "5539": {
+    "stop_id": "5539",
+    "stop_name": "Apollo Or Cholera Hospital",
+    "stop_lat": 13.12872,
+    "stop_lon": 80.29082
+  },
+  "6142": {
+    "stop_id": "6142",
+    "stop_name": "Maraimalai Nagar",
+    "stop_lat": 12.7995,
+    "stop_lon": 80.02328
+  },
+  "104": {
+    "stop_id": "104",
+    "stop_name": "Periyar Salai",
+    "stop_lat": 13.05321,
+    "stop_lon": 80.23732
+  },
+  "101": {
+    "stop_id": "101",
+    "stop_name": "Park Station",
+    "stop_lat": 13.08179,
+    "stop_lon": 80.27412
+  },
+  "102": {
+    "stop_id": "102",
+    "stop_name": "Park Station",
+    "stop_lat": 13.08135,
+    "stop_lon": 80.27311
+  },
+  "100": {
+    "stop_id": "100",
+    "stop_name": "Pallavan Salai",
+    "stop_lat": 13.07483,
+    "stop_lon": 80.27642
+  },
+  "6126": {
+    "stop_id": "6126",
+    "stop_name": "Samiyar Gate",
+    "stop_lat": 12.79493,
+    "stop_lon": 80.02017
+  },
+  "115": {
+    "stop_id": "115",
+    "stop_name": "Ram Theatre",
+    "stop_lat": 13.0515,
+    "stop_lon": 80.21709
+  },
+  "114": {
+    "stop_id": "114",
+    "stop_name": "Pudur High School",
+    "stop_lat": 13.04197,
+    "stop_lon": 80.21627
+  },
+  "6129": {
+    "stop_id": "6129",
+    "stop_name": "Samiyar Gate",
+    "stop_lat": 12.7954,
+    "stop_lon": 80.02022
+  },
+  "6147": {
+    "stop_id": "6147",
+    "stop_name": "Maraimalai Nagar",
+    "stop_lat": 12.80006,
+    "stop_lon": 80.0232
+  },
+  "6174": {
+    "stop_id": "6174",
+    "stop_name": "Kattankulathur",
+    "stop_lat": 12.80907,
+    "stop_lon": 80.0291
+  },
+  "6176": {
+    "stop_id": "6176",
+    "stop_name": "Kattankulathur",
+    "stop_lat": 12.80925,
+    "stop_lon": 80.02961
+  },
+  "5752": {
+    "stop_id": "5752",
+    "stop_name": "Adyar Signal",
+    "stop_lat": 13.00728,
+    "stop_lon": 80.25834
+  },
+  "495": {
+    "stop_id": "495",
+    "stop_name": "Anna Square Bus Terminus one",
+    "stop_lat": 13.06653,
+    "stop_lon": 80.28438
+  },
+  "148": {
+    "stop_id": "148",
+    "stop_name": "Womens Christian College",
+    "stop_lat": 13.06781,
+    "stop_lon": 80.24846
+  },
+  "6187": {
+    "stop_id": "6187",
+    "stop_name": "Sivanandha Gurukulam",
+    "stop_lat": 12.81425,
+    "stop_lon": 80.0328
+  },
+  "6188": {
+    "stop_id": "6188",
+    "stop_name": "Sivanandha Gurukulam",
+    "stop_lat": 12.81452,
+    "stop_lon": 80.03261
+  },
+  "89": {
+    "stop_id": "89",
+    "stop_name": "Mylapore Tank",
+    "stop_lat": 13.03432,
+    "stop_lon": 80.26807
+  },
+  "34": {
+    "stop_id": "34",
+    "stop_name": "Cooptex",
+    "stop_lat": 13.06772,
+    "stop_lon": 80.25497
+  },
+  "35": {
+    "stop_id": "35",
+    "stop_name": "Cooptex",
+    "stop_lat": 13.06779,
+    "stop_lon": 80.25523
+  },
+  "32": {
+    "stop_id": "32",
+    "stop_name": "City Union Bank",
+    "stop_lat": 13.04107,
+    "stop_lon": 80.19925
+  },
+  "30": {
+    "stop_id": "30",
+    "stop_name": "Cit Nagar",
+    "stop_lat": 13.02926,
+    "stop_lon": 80.23079
+  },
+  "31": {
+    "stop_id": "31",
+    "stop_name": "Cit Nagar",
+    "stop_lat": 13.02989,
+    "stop_lon": 80.23086
+  },
+  "19": {
+    "stop_id": "19",
+    "stop_name": "Ajantha",
+    "stop_lat": 13.04701,
+    "stop_lon": 80.2664
+  },
+  "54": {
+    "stop_id": "54",
+    "stop_name": "Hotel Everest",
+    "stop_lat": 13.08081,
+    "stop_lon": 80.2681
+  },
+  "50": {
+    "stop_id": "50",
+    "stop_name": "Express Avenue",
+    "stop_lat": 13.06048,
+    "stop_lon": 80.26537
+  },
+  "51": {
+    "stop_id": "51",
+    "stop_name": "Express Avenue",
+    "stop_lat": 13.06044,
+    "stop_lon": 80.26543
+  },
+  "77": {
+    "stop_id": "77",
+    "stop_name": "Mathews Church",
+    "stop_lat": 13.0417,
+    "stop_lon": 80.20907
+  },
+  "66": {
+    "stop_id": "66",
+    "stop_name": "Lic",
+    "stop_lat": 13.06298,
+    "stop_lon": 80.26387
+  },
+  "65": {
+    "stop_id": "65",
+    "stop_name": "Lic",
+    "stop_lat": 13.06468,
+    "stop_lon": 80.26634
+  },
+  "67": {
+    "stop_id": "67",
+    "stop_name": "Luz Corner",
+    "stop_lat": 13.03866,
+    "stop_lon": 80.26756
+  },
+  "36": {
+    "stop_id": "36",
+    "stop_name": "Corporation School Office",
+    "stop_lat": 13.0565,
+    "stop_lon": 80.24249
+  },
+  "39": {
+    "stop_id": "39",
+    "stop_name": "D P I",
+    "stop_lat": 13.06769,
+    "stop_lon": 80.25335
+  },
+  "41": {
+    "stop_id": "41",
+    "stop_name": "Data Udupi Hotel",
+    "stop_lat": 13.03685,
+    "stop_lon": 80.19854
+  },
+  "573": {
+    "stop_id": "573",
+    "stop_name": "Arumbakkam Ph Road",
+    "stop_lat": 13.07659,
+    "stop_lon": 80.20433
+  },
+  "6": {
+    "stop_id": "6",
+    "stop_name": "Mandaveli Bus Terminus",
+    "stop_lat": 13.02695,
+    "stop_lon": 80.26056
+  },
+  "155": {
+    "stop_id": "155",
+    "stop_name": "Anand Theatre Or Thousand Light",
+    "stop_lat": 13.05742,
+    "stop_lon": 80.25725
+  },
+  "6203": {
+    "stop_id": "6203",
+    "stop_name": "Potheri",
+    "stop_lat": 12.81986,
+    "stop_lon": 80.03674
+  },
+  "6204": {
+    "stop_id": "6204",
+    "stop_name": "Potheri",
+    "stop_lat": 12.8201,
+    "stop_lon": 80.03659
+  },
+  "5": {
+    "stop_id": "5",
+    "stop_name": "Mandaveli Bus Terminus",
+    "stop_lat": 13.02661,
+    "stop_lon": 80.26574
+  },
+  "63": {
+    "stop_id": "63",
+    "stop_name": "Liberty",
+    "stop_lat": 13.05382,
+    "stop_lon": 80.22725
+  },
+  "71": {
+    "stop_id": "71",
+    "stop_name": "M G R Nagar Market",
+    "stop_lat": 13.03632,
+    "stop_lon": 80.20159
+  },
+  "70": {
+    "stop_id": "70",
+    "stop_name": "M G R Nagar",
+    "stop_lat": 13.03728,
+    "stop_lon": 80.19597
+  },
+  "84": {
+    "stop_id": "84",
+    "stop_name": "Munusamy Salai",
+    "stop_lat": 13.03854,
+    "stop_lon": 80.19282
+  },
+  "109": {
+    "stop_id": "109",
+    "stop_name": "Pondicherry Guest House",
+    "stop_lat": 13.0419,
+    "stop_lon": 80.1934
+  },
+  "116": {
+    "stop_id": "116",
+    "stop_name": "Ramasamy Salai Amman Koil",
+    "stop_lat": 13.04145,
+    "stop_lon": 80.19676
+  },
+  "79": {
+    "stop_id": "79",
+    "stop_name": "Mettupalayam",
+    "stop_lat": 13.03225,
+    "stop_lon": 80.22005
+  },
+  "117": {
+    "stop_id": "117",
+    "stop_name": "Royapettah Hospital",
+    "stop_lat": 13.05436,
+    "stop_lon": 80.26415
+  },
+  "119": {
+    "stop_id": "119",
+    "stop_name": "Royapettah Police Station",
+    "stop_lat": 13.05249,
+    "stop_lon": 80.26381
+  },
+  "150": {
+    "stop_id": "150",
+    "stop_name": "Payaigada Evening Bazar",
+    "stop_lat": 13.08555,
+    "stop_lon": 80.28017
+  },
+  "144": {
+    "stop_id": "144",
+    "stop_name": "Velankanni Matric Higher Secondary School",
+    "stop_lat": 13.03876,
+    "stop_lon": 80.20843
+  },
+  "143": {
+    "stop_id": "143",
+    "stop_name": "Velankanni Matric Higher Secondary School",
+    "stop_lat": 13.03859,
+    "stop_lon": 80.20846
+  },
+  "137": {
+    "stop_id": "137",
+    "stop_name": "Trustpuram",
+    "stop_lat": 13.05284,
+    "stop_lon": 80.22151
+  },
+  "139": {
+    "stop_id": "139",
+    "stop_name": "Valluvar Kottam",
+    "stop_lat": 13.05375,
+    "stop_lon": 80.24207
+  },
+  "120": {
+    "stop_id": "120",
+    "stop_name": "Saamiyar Madam",
+    "stop_lat": 13.04685,
+    "stop_lon": 80.21888
+  },
+  "157": {
+    "stop_id": "157",
+    "stop_name": "Westly School",
+    "stop_lat": 13.05742,
+    "stop_lon": 80.2651
+  },
+  "129": {
+    "stop_id": "129",
+    "stop_name": "Spencer Plaza",
+    "stop_lat": 13.06091,
+    "stop_lon": 80.26127
+  },
+  "118": {
+    "stop_id": "118",
+    "stop_name": "Royapettah Police Station",
+    "stop_lat": 13.0524,
+    "stop_lon": 80.26376
+  },
+  "10814": {
+    "stop_id": "10814",
+    "stop_name": "Music College Annamalai Puram",
+    "stop_lat": 13.01889,
+    "stop_lon": 80.26312
+  },
+  "97": {
+    "stop_id": "97",
+    "stop_name": "Nurse Quarters",
+    "stop_lat": 13.08219,
+    "stop_lon": 80.27864
+  },
+  "151": {
+    "stop_id": "151",
+    "stop_name": "Royapettah Hospital",
+    "stop_lat": 13.05444,
+    "stop_lon": 80.26436
+  },
+  "6222": {
+    "stop_id": "6222",
+    "stop_name": "Srm College",
+    "stop_lat": 12.8258,
+    "stop_lon": 80.04104
+  },
+  "105": {
+    "stop_id": "105",
+    "stop_name": "Pf Office",
+    "stop_lat": 13.04908,
+    "stop_lon": 80.26472
+  },
+  "10815": {
+    "stop_id": "10815",
+    "stop_name": "Jayanthi Theatre",
+    "stop_lat": 12.98768,
+    "stop_lon": 80.25624
+  },
+  "110": {
+    "stop_id": "110",
+    "stop_name": "Power House Kodambakkam",
+    "stop_lat": 13.05246,
+    "stop_lon": 80.22025
+  },
+  "111": {
+    "stop_id": "111",
+    "stop_name": "Power House Kodambakkam",
+    "stop_lat": 13.05186,
+    "stop_lon": 80.22025
+  },
+  "145": {
+    "stop_id": "145",
+    "stop_name": "Vetnary Hospital",
+    "stop_lat": 13.05279,
+    "stop_lon": 80.23978
+  },
+  "156": {
+    "stop_id": "156",
+    "stop_name": "Vetnary Hospital",
+    "stop_lat": 13.05255,
+    "stop_lon": 80.24016
+  },
+  "136": {
+    "stop_id": "136",
+    "stop_name": "Thiruvalluvar Statue",
+    "stop_lat": 13.04121,
+    "stop_lon": 80.26825
+  },
+  "6227": {
+    "stop_id": "6227",
+    "stop_name": "Srm College",
+    "stop_lat": 12.82699,
+    "stop_lon": 80.04161
+  },
+  "128": {
+    "stop_id": "128",
+    "stop_name": "Spencer Plaza TVS",
+    "stop_lat": 13.05949,
+    "stop_lon": 80.25992
+  },
+  "21": {
+    "stop_id": "21",
+    "stop_name": "Amudam",
+    "stop_lat": 13.03979,
+    "stop_lon": 80.1933
+  },
+  "6242": {
+    "stop_id": "6242",
+    "stop_name": "Thailavaram",
+    "stop_lat": 12.83077,
+    "stop_lon": 80.04611
+  },
+  "5562": {
+    "stop_id": "5562",
+    "stop_name": "Double Tank",
+    "stop_lat": 13.04061,
+    "stop_lon": 80.20244
+  },
+  "777": {
+    "stop_id": "777",
+    "stop_name": "Bells Road",
+    "stop_lat": 13.064,
+    "stop_lon": 80.27821
+  },
+  "778": {
+    "stop_id": "778",
+    "stop_name": "Bells Road",
+    "stop_lat": 13.06411,
+    "stop_lon": 80.2783
+  },
+  "5564": {
+    "stop_id": "5564",
+    "stop_name": "Shankara Nethralaya",
+    "stop_lat": 13.06747,
+    "stop_lon": 80.25117
+  },
+  "6279": {
+    "stop_id": "6279",
+    "stop_name": "Srinivasapuram",
+    "stop_lat": 12.83983,
+    "stop_lon": 80.05552
+  },
+  "6283": {
+    "stop_id": "6283",
+    "stop_name": "Srinivasapuram",
+    "stop_lat": 12.84032,
+    "stop_lon": 80.05562
+  },
+  "5570": {
+    "stop_id": "5570",
+    "stop_name": "Cid Quarters",
+    "stop_lat": 13.02649,
+    "stop_lon": 80.26415
+  },
+  "6318": {
+    "stop_id": "6318",
+    "stop_name": "Guduvancheri Eb Office",
+    "stop_lat": 12.85117,
+    "stop_lon": 80.06582
+  },
+  "6323": {
+    "stop_id": "6323",
+    "stop_name": "Guduvancheri Eb Office",
+    "stop_lat": 12.8514,
+    "stop_lon": 80.06555
+  },
+  "6333": {
+    "stop_id": "6333",
+    "stop_name": "Akshaya Apartments Guduvanchery",
+    "stop_lat": 12.85401,
+    "stop_lon": 80.06776
+  },
+  "6334": {
+    "stop_id": "6334",
+    "stop_name": "Akshaya Apartments Guduvanchery",
+    "stop_lat": 12.8545,
+    "stop_lon": 80.06793
+  },
+  "6343": {
+    "stop_id": "6343",
+    "stop_name": "Palakka Company",
+    "stop_lat": 12.85684,
+    "stop_lon": 80.06965
+  },
+  "6357": {
+    "stop_id": "6357",
+    "stop_name": "Vattambakkam",
+    "stop_lat": 12.86044,
+    "stop_lon": 79.96028
+  },
+  "5578": {
+    "stop_id": "5578",
+    "stop_name": "Redhills Bus Terminus",
+    "stop_lat": 13.18551,
+    "stop_lon": 80.19125
+  },
+  "5593": {
+    "stop_id": "5593",
+    "stop_name": "Vadapalani Kovil",
+    "stop_lat": 13.0502,
+    "stop_lon": 80.21352
+  },
+  "5607": {
+    "stop_id": "5607",
+    "stop_name": "Tamil Nadu Open University Or Panagal Maligai",
+    "stop_lat": 13.02114,
+    "stop_lon": 80.22568
+  },
+  "5610": {
+    "stop_id": "5610",
+    "stop_name": "Kalpana Hotel",
+    "stop_lat": 13.10318,
+    "stop_lon": 80.20766
+  },
+  "5611": {
+    "stop_id": "5611",
+    "stop_name": "Kallukkadai",
+    "stop_lat": 13.10206,
+    "stop_lon": 80.211
+  },
+  "6379": {
+    "stop_id": "6379",
+    "stop_name": "Urappakam",
+    "stop_lat": 12.8678,
+    "stop_lon": 80.07585
+  },
+  "5620": {
+    "stop_id": "5620",
+    "stop_name": "Medavakkam Mental Hospital",
+    "stop_lat": 13.09119,
+    "stop_lon": 80.24095
+  },
+  "5623": {
+    "stop_id": "5623",
+    "stop_name": "Purasaivakkam Tank",
+    "stop_lat": 13.08365,
+    "stop_lon": 80.2546
+  },
+  "5615": {
+    "stop_id": "5615",
+    "stop_name": "Railway Quarters",
+    "stop_lat": 13.1001,
+    "stop_lon": 80.22531
+  },
+  "5624": {
+    "stop_id": "5624",
+    "stop_name": "Alagappa Schools",
+    "stop_lat": 13.08272,
+    "stop_lon": 80.25448
+  },
+  "1091": {
+    "stop_id": "1091",
+    "stop_name": "D1 Police Station",
+    "stop_lat": 13.06795,
+    "stop_lon": 80.27242
+  },
+  "1090": {
+    "stop_id": "1090",
+    "stop_name": "D1 Police Station",
+    "stop_lat": 13.06784,
+    "stop_lon": 80.27225
+  },
+  "5625": {
+    "stop_id": "5625",
+    "stop_name": "Dharma Prakash Or Mctm School",
+    "stop_lat": 13.08081,
+    "stop_lon": 80.25478
+  },
+  "5628": {
+    "stop_id": "5628",
+    "stop_name": "Egmore Court",
+    "stop_lat": 13.07296,
+    "stop_lon": 80.26198
+  },
+  "5629": {
+    "stop_id": "5629",
+    "stop_name": "Pudupet",
+    "stop_lat": 13.07021,
+    "stop_lon": 80.26607
+  },
+  "5630": {
+    "stop_id": "5630",
+    "stop_name": "Anand Theatre Or Thousand Light",
+    "stop_lat": 13.05733,
+    "stop_lon": 80.2575
+  },
+  "6386": {
+    "stop_id": "6386",
+    "stop_name": "Nariyambakkam",
+    "stop_lat": 12.86876,
+    "stop_lon": 79.97235
+  },
+  "5632": {
+    "stop_id": "5632",
+    "stop_name": "Semmozhi Poonga",
+    "stop_lat": 13.0504,
+    "stop_lon": 80.25263
+  },
+  "5633": {
+    "stop_id": "5633",
+    "stop_name": "Stella Marys College",
+    "stop_lat": 13.04817,
+    "stop_lon": 80.25391
+  },
+  "5637": {
+    "stop_id": "5637",
+    "stop_name": "D.G.P Office",
+    "stop_lat": 13.04307,
+    "stop_lon": 80.27975
+  },
+  "5638": {
+    "stop_id": "5638",
+    "stop_name": "All India Radio Light House",
+    "stop_lat": 13.03916,
+    "stop_lon": 80.27894
+  },
+  "5641": {
+    "stop_id": "5641",
+    "stop_name": "Kuil Thoppu",
+    "stop_lat": 13.02996,
+    "stop_lon": 80.27689
+  },
+  "5640": {
+    "stop_id": "5640",
+    "stop_name": "Employment Office",
+    "stop_lat": 13.03102,
+    "stop_lon": 80.27728
+  },
+  "5645": {
+    "stop_id": "5645",
+    "stop_name": "Employment Office",
+    "stop_lat": 13.03126,
+    "stop_lon": 80.27741
+  },
+  "5647": {
+    "stop_id": "5647",
+    "stop_name": "All India Radio Light House",
+    "stop_lat": 13.03901,
+    "stop_lon": 80.27871
+  },
+  "5646": {
+    "stop_id": "5646",
+    "stop_name": "Santhome Church",
+    "stop_lat": 13.03285,
+    "stop_lon": 80.27747
+  },
+  "6397": {
+    "stop_id": "6397",
+    "stop_name": "Crescent Lake Junction",
+    "stop_lat": 12.87101,
+    "stop_lon": 79.9794
+  },
+  "5656": {
+    "stop_id": "5656",
+    "stop_name": "Music College Annamalai Puram",
+    "stop_lat": 13.0203,
+    "stop_lon": 80.26268
+  },
+  "5657": {
+    "stop_id": "5657",
+    "stop_name": "Music College Annamalai Puram",
+    "stop_lat": 13.01908,
+    "stop_lon": 80.26293
+  },
+  "6407": {
+    "stop_id": "6407",
+    "stop_name": "Serapanacheri",
+    "stop_lat": 12.87326,
+    "stop_lon": 79.98533
+  },
+  "5674": {
+    "stop_id": "5674",
+    "stop_name": "Wavin",
+    "stop_lat": 13.08864,
+    "stop_lon": 80.17189
+  },
+  "5681": {
+    "stop_id": "5681",
+    "stop_name": "Kannagi Statue Or Presidency College",
+    "stop_lat": 13.05763,
+    "stop_lon": 80.28154
+  },
+  "6414": {
+    "stop_id": "6414",
+    "stop_name": "Vanchuvancheri",
+    "stop_lat": 12.87541,
+    "stop_lon": 79.99595
+  },
+  "5695": {
+    "stop_id": "5695",
+    "stop_name": "Thirumangalam Eb Office",
+    "stop_lat": 13.08711,
+    "stop_lon": 80.19795
+  },
+  "5696": {
+    "stop_id": "5696",
+    "stop_name": "Collector Nagar",
+    "stop_lat": 13.08775,
+    "stop_lon": 80.18914
+  },
+  "5697": {
+    "stop_id": "5697",
+    "stop_name": "T S Krishna Nagar",
+    "stop_lat": 13.08798,
+    "stop_lon": 80.18344
+  },
+  "5698": {
+    "stop_id": "5698",
+    "stop_name": "Wavin",
+    "stop_lat": 13.0885,
+    "stop_lon": 80.17198
+  },
+  "5711": {
+    "stop_id": "5711",
+    "stop_name": "Chetpet",
+    "stop_lat": 13.07034,
+    "stop_lon": 80.24207
+  },
+  "5712": {
+    "stop_id": "5712",
+    "stop_name": "M.O.P Vaishnava College",
+    "stop_lat": 13.05499,
+    "stop_lon": 80.24956
+  },
+  "6423": {
+    "stop_id": "6423",
+    "stop_name": "Vandalur Zoo",
+    "stop_lat": 12.87891,
+    "stop_lon": 80.08026
+  },
+  "5719": {
+    "stop_id": "5719",
+    "stop_name": "Chetpet",
+    "stop_lat": 13.06985,
+    "stop_lon": 80.24209
+  },
+  "5720": {
+    "stop_id": "5720",
+    "stop_name": "Pachaiyappas College",
+    "stop_lat": 13.07583,
+    "stop_lon": 80.23468
+  },
+  "5736": {
+    "stop_id": "5736",
+    "stop_name": "Iyappanthangal",
+    "stop_lat": 13.03736,
+    "stop_lon": 80.13892
+  },
+  "6435": {
+    "stop_id": "6435",
+    "stop_name": "Vandalur Zoo",
+    "stop_lat": 12.88092,
+    "stop_lon": 80.08058
+  },
+  "6437": {
+    "stop_id": "6437",
+    "stop_name": "Salamangalam Colony",
+    "stop_lat": 12.88248,
+    "stop_lon": 80.00831
+  },
+  "5738": {
+    "stop_id": "5738",
+    "stop_name": "Porur",
+    "stop_lat": 13.03624,
+    "stop_lon": 80.15321
+  },
+  "5740": {
+    "stop_id": "5740",
+    "stop_name": "Porur Shakthi Nagar",
+    "stop_lat": 13.03158,
+    "stop_lon": 80.16507
+  },
+  "5741": {
+    "stop_id": "5741",
+    "stop_name": "Mugalivakkam",
+    "stop_lat": 13.0292,
+    "stop_lon": 80.16926
+  },
+  "5744": {
+    "stop_id": "5744",
+    "stop_name": "Miot Hospital",
+    "stop_lat": 13.02083,
+    "stop_lon": 80.18448
+  },
+  "5745": {
+    "stop_id": "5745",
+    "stop_name": "Nandambakkam",
+    "stop_lat": 13.01659,
+    "stop_lon": 80.18995
+  },
+  "5746": {
+    "stop_id": "5746",
+    "stop_name": "Military Quarters",
+    "stop_lat": 13.01097,
+    "stop_lon": 80.19583
+  },
+  "5747": {
+    "stop_id": "5747",
+    "stop_name": "Butt Road",
+    "stop_lat": 13.00866,
+    "stop_lon": 80.19799
+  },
+  "5753": {
+    "stop_id": "5753",
+    "stop_name": "M.G.R Janaki College Or Sathya Studio",
+    "stop_lat": 13.01623,
+    "stop_lon": 80.25952
+  },
+  "5754": {
+    "stop_id": "5754",
+    "stop_name": "Dasaprakash Hotel Or Petrol Pump",
+    "stop_lat": 13.07981,
+    "stop_lon": 80.25462
+  },
+  "5755": {
+    "stop_id": "5755",
+    "stop_name": "Rani Meyyammai School",
+    "stop_lat": 13.02275,
+    "stop_lon": 80.26369
+  },
+  "5756": {
+    "stop_id": "5756",
+    "stop_name": "Rani Meyyammai School",
+    "stop_lat": 13.02206,
+    "stop_lon": 80.26342
+  },
+  "5758": {
+    "stop_id": "5758",
+    "stop_name": "M.G.R Janaki College Or Sathya Studio",
+    "stop_lat": 13.01603,
+    "stop_lon": 80.25967
+  },
+  "5766": {
+    "stop_id": "5766",
+    "stop_name": "Maduvankarai",
+    "stop_lat": 13.00459,
+    "stop_lon": 80.21229
+  },
+  "5767": {
+    "stop_id": "5767",
+    "stop_name": "Butt Road",
+    "stop_lat": 13.00729,
+    "stop_lon": 80.1971
+  },
+  "5768": {
+    "stop_id": "5768",
+    "stop_name": "Military Quarters",
+    "stop_lat": 13.01086,
+    "stop_lon": 80.19562
+  },
+  "5769": {
+    "stop_id": "5769",
+    "stop_name": "Nandambakkam",
+    "stop_lat": 13.01671,
+    "stop_lon": 80.1892
+  },
+  "5770": {
+    "stop_id": "5770",
+    "stop_name": "Miot Hospital",
+    "stop_lat": 13.02061,
+    "stop_lon": 80.18442
+  },
+  "5771": {
+    "stop_id": "5771",
+    "stop_name": "D.L.F.",
+    "stop_lat": 13.02365,
+    "stop_lon": 80.17875
+  },
+  "5773": {
+    "stop_id": "5773",
+    "stop_name": "Porur Shakthi Nagar",
+    "stop_lat": 13.03144,
+    "stop_lon": 80.16484
+  },
+  "5774": {
+    "stop_id": "5774",
+    "stop_name": "Porur",
+    "stop_lat": 13.03525,
+    "stop_lon": 80.1547
+  },
+  "5775": {
+    "stop_id": "5775",
+    "stop_name": "Ramachandra Hospital",
+    "stop_lat": 13.03659,
+    "stop_lon": 80.14306
+  },
+  "6453": {
+    "stop_id": "6453",
+    "stop_name": "Salamangalam",
+    "stop_lat": 12.88471,
+    "stop_lon": 80.01218
+  },
+  "5778": {
+    "stop_id": "5778",
+    "stop_name": "Kattupakkam",
+    "stop_lat": 13.04085,
+    "stop_lon": 80.12787
+  },
+  "5779": {
+    "stop_id": "5779",
+    "stop_name": "Chola Hotel Or Music Academy",
+    "stop_lat": 13.04613,
+    "stop_lon": 80.2567
+  },
+  "5780": {
+    "stop_id": "5780",
+    "stop_name": "Karayanchavadi",
+    "stop_lat": 13.04647,
+    "stop_lon": 80.11113
+  },
+  "5781": {
+    "stop_id": "5781",
+    "stop_name": "Kallarai",
+    "stop_lat": 13.04911,
+    "stop_lon": 80.10571
+  },
+  "5782": {
+    "stop_id": "5782",
+    "stop_name": "Poonamallee Government Hospital",
+    "stop_lat": 13.05023,
+    "stop_lon": 80.09929
+  },
+  "5784": {
+    "stop_id": "5784",
+    "stop_name": "Saidapet Metro",
+    "stop_lat": 13.02377,
+    "stop_lon": 80.2282
+  },
+  "5787": {
+    "stop_id": "5787",
+    "stop_name": "Ampa Skywalk Or Arun Hotel",
+    "stop_lat": 13.07465,
+    "stop_lon": 80.22121
+  },
+  "1427": {
+    "stop_id": "1427",
+    "stop_name": "Gosha",
+    "stop_lat": 13.06066,
+    "stop_lon": 80.27769
+  },
+  "5792": {
+    "stop_id": "5792",
+    "stop_name": "Aminjikarai",
+    "stop_lat": 13.07399,
+    "stop_lon": 80.22576
+  },
+  "6460": {
+    "stop_id": "6460",
+    "stop_name": "Padappai",
+    "stop_lat": 12.88665,
+    "stop_lon": 80.02176
+  },
+  "5791": {
+    "stop_id": "5791",
+    "stop_name": "Thadandar Nagar",
+    "stop_lat": 13.02443,
+    "stop_lon": 80.22841
+  },
+  "5789": {
+    "stop_id": "5789",
+    "stop_name": "Ampa Skywalk Or Arun Hotel",
+    "stop_lat": 13.07446,
+    "stop_lon": 80.21961
+  },
+  "5788": {
+    "stop_id": "5788",
+    "stop_name": "Little Mount",
+    "stop_lat": 13.01559,
+    "stop_lon": 80.22506
+  },
+  "1428": {
+    "stop_id": "1428",
+    "stop_name": "Gosha",
+    "stop_lat": 13.06096,
+    "stop_lon": 80.27779
+  },
+  "5797": {
+    "stop_id": "5797",
+    "stop_name": "Aminjikarai",
+    "stop_lat": 13.07386,
+    "stop_lon": 80.2256
+  },
+  "1461": {
+    "stop_id": "1461",
+    "stop_name": "Guindy Bus Terminus",
+    "stop_lat": 13.00928,
+    "stop_lon": 80.21128
+  },
+  "5815": {
+    "stop_id": "5815",
+    "stop_name": "Island Ground",
+    "stop_lat": 13.07464,
+    "stop_lon": 80.28625
+  },
+  "6474": {
+    "stop_id": "6474",
+    "stop_name": "Kizh Padappai",
+    "stop_lat": 12.8887,
+    "stop_lon": 80.02919
+  },
+  "5814": {
+    "stop_id": "5814",
+    "stop_name": "Secretariat",
+    "stop_lat": 13.08002,
+    "stop_lon": 80.28824
+  },
+  "5819": {
+    "stop_id": "5819",
+    "stop_name": "Foreshore Estate Bus Stop",
+    "stop_lat": 13.02573,
+    "stop_lon": 80.27515
+  },
+  "6487": {
+    "stop_id": "6487",
+    "stop_name": "Vandalur Gate",
+    "stop_lat": 12.89229,
+    "stop_lon": 80.08586
+  },
+  "6500": {
+    "stop_id": "6500",
+    "stop_name": "Vallam",
+    "stop_lat": 12.89423,
+    "stop_lon": 79.93221
+  },
+  "6503": {
+    "stop_id": "6503",
+    "stop_name": "Karasangal",
+    "stop_lat": 12.89449,
+    "stop_lon": 80.04688
+  },
+  "6504": {
+    "stop_id": "6504",
+    "stop_name": "Mannivakkam Road Junction",
+    "stop_lat": 12.8945,
+    "stop_lon": 80.06428
+  },
+  "5828": {
+    "stop_id": "5828",
+    "stop_name": "Taylors Road",
+    "stop_lat": 13.07644,
+    "stop_lon": 80.23765
+  },
+  "6525": {
+    "stop_id": "6525",
+    "stop_name": "Natesan School",
+    "stop_lat": 12.90033,
+    "stop_lon": 80.06502
+  },
+  "6549": {
+    "stop_id": "6549",
+    "stop_name": "Lakshmi Nagar",
+    "stop_lat": 12.9058,
+    "stop_lon": 80.06627
+  },
+  "5860": {
+    "stop_id": "5860",
+    "stop_name": "Kathipara",
+    "stop_lat": 13.00738,
+    "stop_lon": 80.20165
+  },
+  "5861": {
+    "stop_id": "5861",
+    "stop_name": "Senneerkuppam Electronic Board House",
+    "stop_lat": 13.05244,
+    "stop_lon": 80.11271
+  },
+  "5862": {
+    "stop_id": "5862",
+    "stop_name": "Senneerkuppam",
+    "stop_lat": 13.05639,
+    "stop_lon": 80.11386
+  },
+  "6550": {
+    "stop_id": "6550",
+    "stop_name": "Vadakal",
+    "stop_lat": 12.90603,
+    "stop_lon": 79.93203
+  },
+  "6554": {
+    "stop_id": "6554",
+    "stop_name": "Perungalattur",
+    "stop_lat": 12.90648,
+    "stop_lon": 80.09617
+  },
+  "1722": {
+    "stop_id": "1722",
+    "stop_name": "Kalaivanar Arangam",
+    "stop_lat": 13.0662,
+    "stop_lon": 80.27548
+  },
+  "5890": {
+    "stop_id": "5890",
+    "stop_name": "Karayanchavadi",
+    "stop_lat": 13.04717,
+    "stop_lon": 80.11188
+  },
+  "1723": {
+    "stop_id": "1723",
+    "stop_name": "Kalaivanar Arangam",
+    "stop_lat": 13.06626,
+    "stop_lon": 80.27483
+  },
+  "6565": {
+    "stop_id": "6565",
+    "stop_name": "Perungalatgur Lake View Stop",
+    "stop_lat": 12.90879,
+    "stop_lon": 80.09853
+  },
+  "6567": {
+    "stop_id": "6567",
+    "stop_name": "Varadarajapuram",
+    "stop_lat": 12.90898,
+    "stop_lon": 80.06866
+  },
+  "5891": {
+    "stop_id": "5891",
+    "stop_name": "Parivakkam Signal",
+    "stop_lat": 13.05649,
+    "stop_lon": 80.09767
+  },
+  "6574": {
+    "stop_id": "6574",
+    "stop_name": "Mudichur Bus Stand",
+    "stop_lat": 12.91146,
+    "stop_lon": 80.06979
+  },
+  "6584": {
+    "stop_id": "6584",
+    "stop_name": "Attai Company",
+    "stop_lat": 12.91443,
+    "stop_lon": 80.07148
+  },
+  "6586": {
+    "stop_id": "6586",
+    "stop_name": "Madanapuram",
+    "stop_lat": 12.91558,
+    "stop_lon": 80.07722
+  },
+  "6594": {
+    "stop_id": "6594",
+    "stop_name": "Irumbuliyur",
+    "stop_lat": 12.91664,
+    "stop_lon": 80.10667
+  },
+  "6596": {
+    "stop_id": "6596",
+    "stop_name": "Therasapuram",
+    "stop_lat": 12.91675,
+    "stop_lon": 79.93258
+  },
+  "6609": {
+    "stop_id": "6609",
+    "stop_name": "Parwati Nagar",
+    "stop_lat": 12.91834,
+    "stop_lon": 80.08164
+  },
+  "1830": {
+    "stop_id": "1830",
+    "stop_name": "Kannagi Statue Or Presidency College",
+    "stop_lat": 13.05756,
+    "stop_lon": 80.28132
+  },
+  "6628": {
+    "stop_id": "6628",
+    "stop_name": "Sri Padmavathi Mahal",
+    "stop_lat": 12.91986,
+    "stop_lon": 80.0871
+  },
+  "6635": {
+    "stop_id": "6635",
+    "stop_name": "Gandhi Nagar",
+    "stop_lat": 12.92097,
+    "stop_lon": 80.08977
+  },
+  "6637": {
+    "stop_id": "6637",
+    "stop_name": "Barathi Nagar",
+    "stop_lat": 12.92164,
+    "stop_lon": 80.0925
+  },
+  "7647": {
+    "stop_id": "7647",
+    "stop_name": "Ayurveda Ashramam",
+    "stop_lat": 13.18454,
+    "stop_lon": 80.19163
+  },
+  "6670": {
+    "stop_id": "6670",
+    "stop_name": "Vettri Nagar",
+    "stop_lat": 12.92358,
+    "stop_lon": 80.09743
+  },
+  "6680": {
+    "stop_id": "6680",
+    "stop_name": "Lakshmipuram",
+    "stop_lat": 12.92555,
+    "stop_lon": 80.10135
+  },
+  "6682": {
+    "stop_id": "6682",
+    "stop_name": "Kulakkarai Bus Stop",
+    "stop_lat": 12.92567,
+    "stop_lon": 80.10433
+  },
+  "6685": {
+    "stop_id": "6685",
+    "stop_name": "Tambaram West",
+    "stop_lat": 12.92584,
+    "stop_lon": 80.1066
+  },
+  "5911": {
+    "stop_id": "5911",
+    "stop_name": "Bsnl Telephone Exchange",
+    "stop_lat": 13.00077,
+    "stop_lon": 80.2563
+  },
+  "5912": {
+    "stop_id": "5912",
+    "stop_name": "Bsnl Telephone Exchange",
+    "stop_lat": 13.00075,
+    "stop_lon": 80.25648
+  },
+  "6692": {
+    "stop_id": "6692",
+    "stop_name": "Tambaram West Bus Stand",
+    "stop_lat": 12.92805,
+    "stop_lon": 80.11933
+  },
+  "76": {
+    "stop_id": "76",
+    "stop_name": "Mandaveli Market",
+    "stop_lat": 13.02901,
+    "stop_lon": 80.26638
+  },
+  "5914": {
+    "stop_id": "5914",
+    "stop_name": "Jayanthi Theatre",
+    "stop_lat": 12.98892,
+    "stop_lon": 80.25602
+  },
+  "6712": {
+    "stop_id": "6712",
+    "stop_name": "Kadaperi",
+    "stop_lat": 12.9331,
+    "stop_lon": 80.12405
+  },
+  "113": {
+    "stop_id": "113",
+    "stop_name": "Pudur High School",
+    "stop_lat": 13.042,
+    "stop_lon": 80.21602
+  },
+  "5918": {
+    "stop_id": "5918",
+    "stop_name": "Kannagi Statue Or Presidency College",
+    "stop_lat": 13.05528,
+    "stop_lon": 80.28166
+  },
+  "47": {
+    "stop_id": "47",
+    "stop_name": "Egmore Womens Hospital",
+    "stop_lat": 13.07159,
+    "stop_lon": 80.25924
+  },
+  "1420": {
+    "stop_id": "1420",
+    "stop_name": "Golden Flats",
+    "stop_lat": 13.08835,
+    "stop_lon": 80.17838
+  },
+  "5921": {
+    "stop_id": "5921",
+    "stop_name": "Queen Marys College",
+    "stop_lat": 13.04559,
+    "stop_lon": 80.27997
+  },
+  "5923": {
+    "stop_id": "5923",
+    "stop_name": "Kannagi Statue Or Presidency College",
+    "stop_lat": 13.05644,
+    "stop_lon": 80.28173
+  },
+  "5926": {
+    "stop_id": "5926",
+    "stop_name": "Iyyappanthangal Bus Depot",
+    "stop_lat": 13.03812,
+    "stop_lon": 80.13487
+  },
+  "5930": {
+    "stop_id": "5930",
+    "stop_name": "Chinthathripet Railway Station",
+    "stop_lat": 13.07889,
+    "stop_lon": 80.27038
+  },
+  "5932": {
+    "stop_id": "5932",
+    "stop_name": "War Memorial",
+    "stop_lat": 13.07423,
+    "stop_lon": 80.2862
+  },
+  "138": {
+    "stop_id": "138",
+    "stop_name": "Trustpuram",
+    "stop_lat": 13.05265,
+    "stop_lon": 80.22157
+  },
+  "7651": {
+    "stop_id": "7651",
+    "stop_name": "Ayurveda Ashramam",
+    "stop_lat": 13.18465,
+    "stop_lon": 80.1914
+  },
+  "6693": {
+    "stop_id": "6693",
+    "stop_name": "Tambaram West Bus Stand",
+    "stop_lat": 12.92772,
+    "stop_lon": 80.11864
+  },
+  "2414": {
+    "stop_id": "2414",
+    "stop_name": "Madras University",
+    "stop_lat": 13.06542,
+    "stop_lon": 80.28363
+  },
+  "2413": {
+    "stop_id": "2413",
+    "stop_name": "Madras University",
+    "stop_lat": 13.06537,
+    "stop_lon": 80.28383
+  },
+  "10914": {
+    "stop_id": "10914",
+    "stop_name": "Besant Nagar",
+    "stop_lat": 13.00068,
+    "stop_lon": 80.26695
+  },
+  "5922": {
+    "stop_id": "5922",
+    "stop_name": "Vivekananda House",
+    "stop_lat": 13.051,
+    "stop_lon": 80.28082
+  },
+  "5916": {
+    "stop_id": "5916",
+    "stop_name": "Vivekananda House",
+    "stop_lat": 13.05038,
+    "stop_lon": 80.28085
+  },
+  "5560": {
+    "stop_id": "5560",
+    "stop_name": "M.G.R Salai Nungambakkam Or Palm Grove",
+    "stop_lat": 13.05319,
+    "stop_lon": 80.24806
+  },
+  "2601": {
+    "stop_id": "2601",
+    "stop_name": "Marina Beach",
+    "stop_lat": 13.0613,
+    "stop_lon": 80.28289
+  },
+  "2602": {
+    "stop_id": "2602",
+    "stop_name": "Marina Beach",
+    "stop_lat": 13.06142,
+    "stop_lon": 80.28278
+  },
+  "7585": {
+    "stop_id": "7585",
+    "stop_name": "Thandal Kazhani",
+    "stop_lat": 13.176,
+    "stop_lon": 80.19616
+  },
+  "5721": {
+    "stop_id": "5721",
+    "stop_name": "E.S.I Hospital Ayanavaram",
+    "stop_lat": 13.09477,
+    "stop_lon": 80.24139
+  },
+  "7586": {
+    "stop_id": "7586",
+    "stop_name": "Thandal Kazhani",
+    "stop_lat": 13.17602,
+    "stop_lon": 80.1964
+  },
+  "7507": {
+    "stop_id": "7507",
+    "stop_name": "Puzhal Jail",
+    "stop_lat": 13.16386,
+    "stop_lon": 80.20267
+  },
+  "7509": {
+    "stop_id": "7509",
+    "stop_name": "Puzhal Jail",
+    "stop_lat": 13.16431,
+    "stop_lon": 80.2023
+  },
+  "9888": {
+    "stop_id": "9888",
+    "stop_name": "Mannady Police Quarters",
+    "stop_lat": 13.09767,
+    "stop_lon": 80.28659
+  },
+  "9890": {
+    "stop_id": "9890",
+    "stop_name": "Mannady Police Quarters",
+    "stop_lat": 13.09774,
+    "stop_lon": 80.28652
+  },
+  "8364": {
+    "stop_id": "8364",
+    "stop_name": "Tambaram Tb Hospital",
+    "stop_lat": 12.9441,
+    "stop_lon": 80.13471
+  },
+  "8365": {
+    "stop_id": "8365",
+    "stop_name": "Tambaram Tb Hospital",
+    "stop_lat": 12.9441,
+    "stop_lon": 80.1345
+  },
+  "2820": {
+    "stop_id": "2820",
+    "stop_name": "Mmda Colony Road Junction",
+    "stop_lat": 13.06518,
+    "stop_lon": 80.21125
+  },
+  "8382": {
+    "stop_id": "8382",
+    "stop_name": "Chromepet Mit Gate",
+    "stop_lat": 12.94706,
+    "stop_lon": 80.13702
+  },
+  "8379": {
+    "stop_id": "8379",
+    "stop_name": "D B Jain College",
+    "stop_lat": 12.94696,
+    "stop_lon": 80.23995
+  },
+  "8389": {
+    "stop_id": "8389",
+    "stop_name": "Kamatchi Hospital",
+    "stop_lat": 12.94841,
+    "stop_lon": 80.20928
+  },
+  "8390": {
+    "stop_id": "8390",
+    "stop_name": "Puliyamaram Sunnambu Kolathur",
+    "stop_lat": 12.94848,
+    "stop_lon": 80.19906
+  },
+  "8386": {
+    "stop_id": "8386",
+    "stop_name": "Chromepet Mit Gate",
+    "stop_lat": 12.948,
+    "stop_lon": 80.13741
+  },
+  "8391": {
+    "stop_id": "8391",
+    "stop_name": "Sunnambu Kolathur",
+    "stop_lat": 12.9485,
+    "stop_lon": 80.19536
+  },
+  "8394": {
+    "stop_id": "8394",
+    "stop_name": "Sri Nagar",
+    "stop_lat": 12.94865,
+    "stop_lon": 80.20327
+  },
+  "8395": {
+    "stop_id": "8395",
+    "stop_name": "Puliyamaram Sunnambu Kolathur",
+    "stop_lat": 12.94866,
+    "stop_lon": 80.1992
+  },
+  "8397": {
+    "stop_id": "8397",
+    "stop_name": "Sunnambu Kolathur",
+    "stop_lat": 12.94868,
+    "stop_lon": 80.19522
+  },
+  "8400": {
+    "stop_id": "8400",
+    "stop_name": "Sri Nagar",
+    "stop_lat": 12.94876,
+    "stop_lon": 80.20327
+  },
+  "8409": {
+    "stop_id": "8409",
+    "stop_name": "Nokia",
+    "stop_lat": 12.94915,
+    "stop_lon": 79.93863
+  },
+  "8410": {
+    "stop_id": "8410",
+    "stop_name": "Eachangadu Junction",
+    "stop_lat": 12.94918,
+    "stop_lon": 80.18384
+  },
+  "8411": {
+    "stop_id": "8411",
+    "stop_name": "Thoraipakkam Check Post 230 K V Tower",
+    "stop_lat": 12.94928,
+    "stop_lon": 80.22146
+  },
+  "8415": {
+    "stop_id": "8415",
+    "stop_name": "Thoraipakkam Check Post 230 K V Tower",
+    "stop_lat": 12.94949,
+    "stop_lon": 80.22121
+  },
+  "2898": {
+    "stop_id": "2898",
+    "stop_name": "Mullai Nagar Bus Stand",
+    "stop_lat": 13.12237,
+    "stop_lon": 80.26583
+  },
+  "8418": {
+    "stop_id": "8418",
+    "stop_name": "Seevaram",
+    "stop_lat": 12.95103,
+    "stop_lon": 80.2413
+  },
+  "8419": {
+    "stop_id": "8419",
+    "stop_name": "Perumal Nagar",
+    "stop_lat": 12.95126,
+    "stop_lon": 80.1741
+  },
+  "8420": {
+    "stop_id": "8420",
+    "stop_name": "Perumal Nagar",
+    "stop_lat": 12.95142,
+    "stop_lon": 80.17418
+  },
+  "8421": {
+    "stop_id": "8421",
+    "stop_name": "Chromepet",
+    "stop_lat": 12.95152,
+    "stop_lon": 80.14011
+  },
+  "6568": {
+    "stop_id": "6568",
+    "stop_name": "Perungalatgur Lake View Stop",
+    "stop_lat": 12.90909,
+    "stop_lon": 80.09828
+  },
+  "8425": {
+    "stop_id": "8425",
+    "stop_name": "Seevaram",
+    "stop_lat": 12.95165,
+    "stop_lon": 80.24178
+  },
+  "8440": {
+    "stop_id": "8440",
+    "stop_name": "Vels University",
+    "stop_lat": 12.95435,
+    "stop_lon": 80.15932
+  },
+  "8444": {
+    "stop_id": "8444",
+    "stop_name": "Vels University",
+    "stop_lat": 12.95452,
+    "stop_lon": 80.15936
+  },
+  "8454": {
+    "stop_id": "8454",
+    "stop_name": "Vallakottai Koot Road",
+    "stop_lat": 12.95525,
+    "stop_lon": 79.94151
+  },
+  "8456": {
+    "stop_id": "8456",
+    "stop_name": "Ganapathy Nagar",
+    "stop_lat": 12.9555,
+    "stop_lon": 80.15392
+  },
+  "8457": {
+    "stop_id": "8457",
+    "stop_name": "Ganapathy Nagar",
+    "stop_lat": 12.95567,
+    "stop_lon": 80.15379
+  },
+  "8462": {
+    "stop_id": "8462",
+    "stop_name": "Saravana Store Chromepet",
+    "stop_lat": 12.95656,
+    "stop_lon": 80.14346
+  },
+  "8464": {
+    "stop_id": "8464",
+    "stop_name": "Saravana Store Chromepet",
+    "stop_lat": 12.95692,
+    "stop_lon": 80.14326
+  },
+  "8470": {
+    "stop_id": "8470",
+    "stop_name": "Pallavaram New Bridge",
+    "stop_lat": 12.95845,
+    "stop_lon": 80.15029
+  },
+  "8474": {
+    "stop_id": "8474",
+    "stop_name": "Pallavaram New Bridge",
+    "stop_lat": 12.95868,
+    "stop_lon": 80.15035
+  },
+  "8481": {
+    "stop_id": "8481",
+    "stop_name": "Perungudi",
+    "stop_lat": 12.95948,
+    "stop_lon": 80.24487
+  },
+  "8477": {
+    "stop_id": "8477",
+    "stop_name": "Perungudi",
+    "stop_lat": 12.95883,
+    "stop_lon": 80.24439
+  },
+  "8508": {
+    "stop_id": "8508",
+    "stop_name": "Sriperumbudur Bypass",
+    "stop_lat": 12.96226,
+    "stop_lon": 79.94527
+  },
+  "8542": {
+    "stop_id": "8542",
+    "stop_name": "Kandanchavadi",
+    "stop_lat": 12.96532,
+    "stop_lon": 80.24755
+  },
+  "8561": {
+    "stop_id": "8561",
+    "stop_name": "Kandanchavadi",
+    "stop_lat": 12.96693,
+    "stop_lon": 80.24783
+  },
+  "8567": {
+    "stop_id": "8567",
+    "stop_name": "Pallavaram",
+    "stop_lat": 12.96762,
+    "stop_lon": 80.14906
+  },
+  "6747": {
+    "stop_id": "6747",
+    "stop_name": "Tambaram Sanatorium B.T",
+    "stop_lat": 12.93707,
+    "stop_lon": 80.12809
+  },
+  "6718": {
+    "stop_id": "6718",
+    "stop_name": "Kadaperi",
+    "stop_lat": 12.93339,
+    "stop_lon": 80.12472
+  },
+  "6528": {
+    "stop_id": "6528",
+    "stop_name": "Perungalathur Sriram Gate",
+    "stop_lat": 12.90095,
+    "stop_lon": 80.09231
+  },
+  "8577": {
+    "stop_id": "8577",
+    "stop_name": "Pallavaram Bus Stand",
+    "stop_lat": 12.96698,
+    "stop_lon": 80.14872
+  },
+  "8578": {
+    "stop_id": "8578",
+    "stop_name": "Pallavaram",
+    "stop_lat": 12.96891,
+    "stop_lon": 80.15
+  },
+  "3276": {
+    "stop_id": "3276",
+    "stop_name": "Padmanaba Theatre",
+    "stop_lat": 13.10222,
+    "stop_lon": 80.2742
+  },
+  "8593": {
+    "stop_id": "8593",
+    "stop_name": "Pallavaram Market",
+    "stop_lat": 12.96961,
+    "stop_lon": 80.14755
+  },
+  "8594": {
+    "stop_id": "8594",
+    "stop_name": "Pallavaram Market",
+    "stop_lat": 12.96972,
+    "stop_lon": 80.14756
+  },
+  "8598": {
+    "stop_id": "8598",
+    "stop_name": "Pallavaram Aadu Thotti",
+    "stop_lat": 12.97051,
+    "stop_lon": 80.14513
+  },
+  "8599": {
+    "stop_id": "8599",
+    "stop_name": "Pallavaram Aadu Thotti",
+    "stop_lat": 12.97077,
+    "stop_lon": 80.14501
+  },
+  "8610": {
+    "stop_id": "8610",
+    "stop_name": "Muthamil Nagar Pallavaram",
+    "stop_lat": 12.97147,
+    "stop_lon": 80.14254
+  },
+  "8611": {
+    "stop_id": "8611",
+    "stop_name": "Muthamil Nagar Pallavaram",
+    "stop_lat": 12.9716,
+    "stop_lon": 80.14244
+  },
+  "8623": {
+    "stop_id": "8623",
+    "stop_name": "Krishna Nagar",
+    "stop_lat": 12.97268,
+    "stop_lon": 80.13865
+  },
+  "8625": {
+    "stop_id": "8625",
+    "stop_name": "Krishna Nagar",
+    "stop_lat": 12.97291,
+    "stop_lon": 80.13837
+  },
+  "8624": {
+    "stop_id": "8624",
+    "stop_name": "I G P",
+    "stop_lat": 12.97274,
+    "stop_lon": 80.25031
+  },
+  "8637": {
+    "stop_id": "8637",
+    "stop_name": "Pammal",
+    "stop_lat": 12.97437,
+    "stop_lon": 80.13531
+  },
+  "8638": {
+    "stop_id": "8638",
+    "stop_name": "Pammal",
+    "stop_lat": 12.97447,
+    "stop_lon": 80.13528
+  },
+  "8636": {
+    "stop_id": "8636",
+    "stop_name": "I G P",
+    "stop_lat": 12.97431,
+    "stop_lon": 80.25037
+  },
+  "8643": {
+    "stop_id": "8643",
+    "stop_name": "Pammal Sankar Nagar",
+    "stop_lat": 12.97483,
+    "stop_lon": 80.13296
+  },
+  "8652": {
+    "stop_id": "8652",
+    "stop_name": "Velachery",
+    "stop_lat": 12.97603,
+    "stop_lon": 80.22105
+  },
+  "8660": {
+    "stop_id": "8660",
+    "stop_name": "Velachery",
+    "stop_lat": 12.97617,
+    "stop_lon": 80.22124
+  },
+  "8671": {
+    "stop_id": "8671",
+    "stop_name": "Pammal Theatre",
+    "stop_lat": 12.97769,
+    "stop_lon": 80.1305
+  },
+  "8672": {
+    "stop_id": "8672",
+    "stop_name": "Pammal Theatre",
+    "stop_lat": 12.9777,
+    "stop_lon": 80.13059
+  },
+  "10987": {
+    "stop_id": "10987",
+    "stop_name": "Arumbakkam Ph Road",
+    "stop_lat": 13.07717,
+    "stop_lon": 80.20891
+  },
+  "8686": {
+    "stop_id": "8686",
+    "stop_name": "Tansi Nagar",
+    "stop_lat": 12.97837,
+    "stop_lon": 80.22529
+  },
+  "8689": {
+    "stop_id": "8689",
+    "stop_name": "Tansi Nagar",
+    "stop_lat": 12.97853,
+    "stop_lon": 80.22521
+  },
+  "8690": {
+    "stop_id": "8690",
+    "stop_name": "Srp Tools",
+    "stop_lat": 12.97856,
+    "stop_lon": 80.25222
+  },
+  "8693": {
+    "stop_id": "8693",
+    "stop_name": "Srp Tools",
+    "stop_lat": 12.97862,
+    "stop_lon": 80.25254
+  },
+  "5642": {
+    "stop_id": "5642",
+    "stop_name": "Poonamallee Municipality Or Kumananchavadi",
+    "stop_lat": 13.0448,
+    "stop_lon": 80.11589
+  },
+  "8701": {
+    "stop_id": "8701",
+    "stop_name": "Mageshwari Nagar",
+    "stop_lat": 12.97945,
+    "stop_lon": 80.21894
+  },
+  "8699": {
+    "stop_id": "8699",
+    "stop_name": "Thirusoolam National Airport",
+    "stop_lat": 12.97937,
+    "stop_lon": 80.16226
+  },
+  "8707": {
+    "stop_id": "8707",
+    "stop_name": "Anakaputhur Higher Secondary School",
+    "stop_lat": 12.98005,
+    "stop_lon": 80.12899
+  },
+  "8714": {
+    "stop_id": "8714",
+    "stop_name": "Baby Nagar",
+    "stop_lat": 12.9804,
+    "stop_lon": 80.22859
+  },
+  "8710": {
+    "stop_id": "8710",
+    "stop_name": "S R P Tools",
+    "stop_lat": 12.98021,
+    "stop_lon": 80.25119
+  },
+  "5822": {
+    "stop_id": "5822",
+    "stop_name": "M.G.R.Koyambedu Bus Terminus",
+    "stop_lat": 13.0688,
+    "stop_lon": 80.2052
+  },
+  "8711": {
+    "stop_id": "8711",
+    "stop_name": "Srp Tools",
+    "stop_lat": 12.9803,
+    "stop_lon": 80.25155
+  },
+  "5790": {
+    "stop_id": "5790",
+    "stop_name": "Saidapet",
+    "stop_lat": 13.02239,
+    "stop_lon": 80.22644
+  },
+  "8726": {
+    "stop_id": "8726",
+    "stop_name": "Pillaiyar Kovil",
+    "stop_lat": 12.98123,
+    "stop_lon": 80.2382
+  },
+  "8728": {
+    "stop_id": "8728",
+    "stop_name": "Pillaiyar Kovil",
+    "stop_lat": 12.9814,
+    "stop_lon": 80.23858
+  },
+  "8729": {
+    "stop_id": "8729",
+    "stop_name": "Thirusoolam National Airport",
+    "stop_lat": 12.98136,
+    "stop_lon": 80.16563
+  },
+  "52": {
+    "stop_id": "52",
+    "stop_name": "Flower Bazzar",
+    "stop_lat": 13.08752,
+    "stop_lon": 80.28142
+  },
+  "5650": {
+    "stop_id": "5650",
+    "stop_name": "Panagal Maligai Or Saiadapet Bridge",
+    "stop_lat": 13.01913,
+    "stop_lon": 80.22435
+  },
+  "8727": {
+    "stop_id": "8727",
+    "stop_name": "Bharathi Nagar",
+    "stop_lat": 12.98117,
+    "stop_lon": 80.2343
+  },
+  "8736": {
+    "stop_id": "8736",
+    "stop_name": "Baby Nagar",
+    "stop_lat": 12.98173,
+    "stop_lon": 80.23043
+  },
+  "8734": {
+    "stop_id": "8734",
+    "stop_name": "Bharathi Nagar",
+    "stop_lat": 12.98171,
+    "stop_lon": 80.23349
+  },
+  "99": {
+    "stop_id": "99",
+    "stop_name": "Pallavan Salai",
+    "stop_lat": 13.07561,
+    "stop_lon": 80.27621
+  },
+  "8756": {
+    "stop_id": "8756",
+    "stop_name": "Anakaputhur Amman Kovil",
+    "stop_lat": 12.9832,
+    "stop_lon": 80.12769
+  },
+  "8757": {
+    "stop_id": "8757",
+    "stop_name": "Anakaputhur Amman Kovil",
+    "stop_lat": 12.98329,
+    "stop_lon": 80.12772
+  },
+  "8762": {
+    "stop_id": "8762",
+    "stop_name": "Murugan Kalyana Mandapam",
+    "stop_lat": 12.9839,
+    "stop_lon": 80.21798
+  },
+  "5618": {
+    "stop_id": "5618",
+    "stop_name": "Sayani Theatre Aynavaram",
+    "stop_lat": 13.09779,
+    "stop_lon": 80.23975
+  },
+  "8777": {
+    "stop_id": "8777",
+    "stop_name": "Dhandeeswaran Nagar",
+    "stop_lat": 12.98541,
+    "stop_lon": 80.22331
+  },
+  "8778": {
+    "stop_id": "8778",
+    "stop_name": "Dhandeeswaran Nagar",
+    "stop_lat": 12.98546,
+    "stop_lon": 80.22325
+  },
+  "8788": {
+    "stop_id": "8788",
+    "stop_name": "Thiruvanmiyur Depot",
+    "stop_lat": 12.98641,
+    "stop_lon": 80.25802
+  },
+  "8799": {
+    "stop_id": "8799",
+    "stop_name": "Velachery Erikarai",
+    "stop_lat": 12.98726,
+    "stop_lon": 80.21835
+  },
+  "8804": {
+    "stop_id": "8804",
+    "stop_name": "Tidel Park",
+    "stop_lat": 12.98741,
+    "stop_lon": 80.25157
+  },
+  "8808": {
+    "stop_id": "8808",
+    "stop_name": "Meeanambakkam Metro",
+    "stop_lat": 12.98746,
+    "stop_lon": 80.17596
+  },
+  "10229": {
+    "stop_id": "10229",
+    "stop_name": "Mathiyas Chruch",
+    "stop_lat": 13.04169,
+    "stop_lon": 80.2089
+  },
+  "10230": {
+    "stop_id": "10230",
+    "stop_name": "Brindavan Street",
+    "stop_lat": 13.04209,
+    "stop_lon": 80.22506
+  },
+  "8811": {
+    "stop_id": "8811",
+    "stop_name": "Jayanthi Theatre",
+    "stop_lat": 12.98772,
+    "stop_lon": 80.25496
+  },
+  "8813": {
+    "stop_id": "8813",
+    "stop_name": "Gandhi Road",
+    "stop_lat": 12.98771,
+    "stop_lon": 80.22308
+  },
+  "8815": {
+    "stop_id": "8815",
+    "stop_name": "Karima Nagar",
+    "stop_lat": 12.98775,
+    "stop_lon": 80.11827
+  },
+  "8816": {
+    "stop_id": "8816",
+    "stop_name": "Gandhi Road",
+    "stop_lat": 12.98776,
+    "stop_lon": 80.22303
+  },
+  "8820": {
+    "stop_id": "8820",
+    "stop_name": "Tidel Park",
+    "stop_lat": 12.9881,
+    "stop_lon": 80.25238
+  },
+  "8836": {
+    "stop_id": "8836",
+    "stop_name": "Karima Nagar Company",
+    "stop_lat": 12.98967,
+    "stop_lon": 80.11704
+  },
+  "8837": {
+    "stop_id": "8837",
+    "stop_name": "Karima Nagar Company",
+    "stop_lat": 12.98997,
+    "stop_lon": 80.11671
+  },
+  "8843": {
+    "stop_id": "8843",
+    "stop_name": "Guru Nanak College",
+    "stop_lat": 12.99052,
+    "stop_lon": 80.2203
+  },
+  "8857": {
+    "stop_id": "8857",
+    "stop_name": "Guru Nanak College",
+    "stop_lat": 12.99129,
+    "stop_lon": 80.21952
+  },
+  "3888": {
+    "stop_id": "3888",
+    "stop_name": "Ramalingapuram Toll",
+    "stop_lat": 13.10894,
+    "stop_lon": 80.26714
+  },
+  "7547": {
+    "stop_id": "7547",
+    "stop_name": "Kavangarai",
+    "stop_lat": 13.17046,
+    "stop_lon": 80.19923
+  },
+  "7548": {
+    "stop_id": "7548",
+    "stop_name": "Kavangarai",
+    "stop_lat": 13.1705,
+    "stop_lon": 80.19952
+  },
+  "6755": {
+    "stop_id": "6755",
+    "stop_name": "Pulianthope Police Station P1",
+    "stop_lat": 13.09985,
+    "stop_lon": 80.25965
+  },
+  "6780": {
+    "stop_id": "6780",
+    "stop_name": "Thambu Chetty Street",
+    "stop_lat": 13.1026,
+    "stop_lon": 80.29076
+  },
+  "6781": {
+    "stop_id": "6781",
+    "stop_name": "Moorthy Nagar",
+    "stop_lat": 13.10264,
+    "stop_lon": 80.10824
+  },
+  "6782": {
+    "stop_id": "6782",
+    "stop_name": "Moorthy Nagar",
+    "stop_lat": 13.1027,
+    "stop_lon": 80.10837
+  },
+  "6791": {
+    "stop_id": "6791",
+    "stop_name": "Bharathi Arts College",
+    "stop_lat": 13.10329,
+    "stop_lon": 80.28676
+  },
+  "6806": {
+    "stop_id": "6806",
+    "stop_name": "Basin Bridge",
+    "stop_lat": 13.10482,
+    "stop_lon": 80.27121
+  },
+  "6808": {
+    "stop_id": "6808",
+    "stop_name": "Stanley Hospital",
+    "stop_lat": 13.10504,
+    "stop_lon": 80.28414
+  },
+  "6809": {
+    "stop_id": "6809",
+    "stop_name": "Stanley Hospital",
+    "stop_lat": 13.10509,
+    "stop_lon": 80.28439
+  },
+  "6810": {
+    "stop_id": "6810",
+    "stop_name": "Mettupalayam Pearmbur",
+    "stop_lat": 13.10518,
+    "stop_lon": 80.25292
+  },
+  "6814": {
+    "stop_id": "6814",
+    "stop_name": "Vasantham Nagar",
+    "stop_lat": 13.1054,
+    "stop_lon": 80.10847
+  },
+  "6820": {
+    "stop_id": "6820",
+    "stop_name": "Jamalaya",
+    "stop_lat": 13.10633,
+    "stop_lon": 80.24939
+  },
+  "6821": {
+    "stop_id": "6821",
+    "stop_name": "Royapuram",
+    "stop_lat": 13.10618,
+    "stop_lon": 80.29277
+  },
+  "6822": {
+    "stop_id": "6822",
+    "stop_name": "Jamalaya",
+    "stop_lat": 13.10629,
+    "stop_lon": 80.25041
+  },
+  "6845": {
+    "stop_id": "6845",
+    "stop_name": "Perambur Railway Station",
+    "stop_lat": 13.10866,
+    "stop_lon": 80.24421
+  },
+  "6876": {
+    "stop_id": "6876",
+    "stop_name": "Pencil Factory",
+    "stop_lat": 13.11126,
+    "stop_lon": 80.27784
+  },
+  "6878": {
+    "stop_id": "6878",
+    "stop_name": "Jb Estate",
+    "stop_lat": 13.11143,
+    "stop_lon": 80.10851
+  },
+  "6880": {
+    "stop_id": "6880",
+    "stop_name": "Vyasarpadi",
+    "stop_lat": 13.11148,
+    "stop_lon": 80.26493
+  },
+  "6881": {
+    "stop_id": "6881",
+    "stop_name": "Jb Estate",
+    "stop_lat": 13.11155,
+    "stop_lon": 80.10864
+  },
+  "6887": {
+    "stop_id": "6887",
+    "stop_name": "Pandian Theatre",
+    "stop_lat": 13.11265,
+    "stop_lon": 80.28176
+  },
+  "6888": {
+    "stop_id": "6888",
+    "stop_name": "Pandian Theatre",
+    "stop_lat": 13.11268,
+    "stop_lon": 80.28167
+  },
+  "10319": {
+    "stop_id": "10319",
+    "stop_name": "Nehru Stadium Or Taluka Office",
+    "stop_lat": 13.08666,
+    "stop_lon": 80.2703
+  },
+  "6906": {
+    "stop_id": "6906",
+    "stop_name": "Venus Theatre",
+    "stop_lat": 13.11364,
+    "stop_lon": 80.23547
+  },
+  "6911": {
+    "stop_id": "6911",
+    "stop_name": "Avadi Mosque",
+    "stop_lat": 13.11416,
+    "stop_lon": 80.10808
+  },
+  "6912": {
+    "stop_id": "6912",
+    "stop_name": "Avadi Mosque",
+    "stop_lat": 13.11433,
+    "stop_lon": 80.10818
+  },
+  "6914": {
+    "stop_id": "6914",
+    "stop_name": "Kannan Street",
+    "stop_lat": 13.11441,
+    "stop_lon": 80.27702
+  },
+  "6915": {
+    "stop_id": "6915",
+    "stop_name": "Kannan Street",
+    "stop_lat": 13.11456,
+    "stop_lon": 80.2771
+  },
+  "6933": {
+    "stop_id": "6933",
+    "stop_name": "Kamarajar Salai",
+    "stop_lat": 13.11546,
+    "stop_lon": 80.23248
+  },
+  "6935": {
+    "stop_id": "6935",
+    "stop_name": "Avadi Market",
+    "stop_lat": 13.11571,
+    "stop_lon": 80.10515
+  },
+  "6939": {
+    "stop_id": "6939",
+    "stop_name": "Avadi Market",
+    "stop_lat": 13.11576,
+    "stop_lon": 80.10515
+  },
+  "6949": {
+    "stop_id": "6949",
+    "stop_name": "Peravallur",
+    "stop_lat": 13.11653,
+    "stop_lon": 80.23103
+  },
+  "6955": {
+    "stop_id": "6955",
+    "stop_name": "Kannigapuram",
+    "stop_lat": 13.11659,
+    "stop_lon": 80.10062
+  },
+  "6953": {
+    "stop_id": "6953",
+    "stop_name": "Kannigapuram",
+    "stop_lat": 13.11648,
+    "stop_lon": 80.10064
+  },
+  "6961": {
+    "stop_id": "6961",
+    "stop_name": "Avadi Government Hospital",
+    "stop_lat": 13.11693,
+    "stop_lon": 80.09781
+  },
+  "6967": {
+    "stop_id": "6967",
+    "stop_name": "Theagaraya College",
+    "stop_lat": 13.11715,
+    "stop_lon": 80.28411
+  },
+  "6968": {
+    "stop_id": "6968",
+    "stop_name": "Ramarathna Theatre",
+    "stop_lat": 13.11722,
+    "stop_lon": 80.09637
+  },
+  "6969": {
+    "stop_id": "6969",
+    "stop_name": "Theagaraya College",
+    "stop_lat": 13.11737,
+    "stop_lon": 80.28435
+  },
+  "6978": {
+    "stop_id": "6978",
+    "stop_name": "Ambedkar College Vyasarpadi",
+    "stop_lat": 13.1183,
+    "stop_lon": 80.25936
+  },
+  "6998": {
+    "stop_id": "6998",
+    "stop_name": "Avadi Check Post",
+    "stop_lat": 13.11904,
+    "stop_lon": 80.09503
+  },
+  "7014": {
+    "stop_id": "7014",
+    "stop_name": "Maharani Post Office",
+    "stop_lat": 13.11947,
+    "stop_lon": 80.28555
+  },
+  "7017": {
+    "stop_id": "7017",
+    "stop_name": "Avadi Check Post",
+    "stop_lat": 13.11962,
+    "stop_lon": 80.096
+  },
+  "7020": {
+    "stop_id": "7020",
+    "stop_name": "Maharani Post Office",
+    "stop_lat": 13.11976,
+    "stop_lon": 80.28581
+  },
+  "7022": {
+    "stop_id": "7022",
+    "stop_name": "Sharma Nagar",
+    "stop_lat": 13.12039,
+    "stop_lon": 80.25478
+  },
+  "7024": {
+    "stop_id": "7024",
+    "stop_name": "Sharma Nagar",
+    "stop_lat": 13.12048,
+    "stop_lon": 80.25442
+  },
+  "7027": {
+    "stop_id": "7027",
+    "stop_name": "Kolathur Anna Salai",
+    "stop_lat": 13.12071,
+    "stop_lon": 80.22403
+  },
+  "7030": {
+    "stop_id": "7030",
+    "stop_name": "Kolathur Anna Salai",
+    "stop_lat": 13.12088,
+    "stop_lon": 80.22403
+  },
+  "7042": {
+    "stop_id": "7042",
+    "stop_name": "Raaki Theatre",
+    "stop_lat": 13.12181,
+    "stop_lon": 80.14792
+  },
+  "7045": {
+    "stop_id": "7045",
+    "stop_name": "Erukkancheri Toll Gate",
+    "stop_lat": 13.12204,
+    "stop_lon": 80.251
+  },
+  "7052": {
+    "stop_id": "7052",
+    "stop_name": "Mani Koondu",
+    "stop_lat": 13.12226,
+    "stop_lon": 80.28703
+  },
+  "7046": {
+    "stop_id": "7046",
+    "stop_name": "Erukkancheri Toll Gate",
+    "stop_lat": 13.12229,
+    "stop_lon": 80.25109
+  },
+  "7057": {
+    "stop_id": "7057",
+    "stop_name": "Raaki Theatre",
+    "stop_lat": 13.12278,
+    "stop_lon": 80.14821
+  },
+  "7059": {
+    "stop_id": "7059",
+    "stop_name": "Mkb Nagar East",
+    "stop_lat": 13.12302,
+    "stop_lon": 80.26063
+  },
+  "7061": {
+    "stop_id": "7061",
+    "stop_name": "Tube Products Of India",
+    "stop_lat": 13.12332,
+    "stop_lon": 80.11251
+  },
+  "7081": {
+    "stop_id": "7081",
+    "stop_name": "Erukancherry",
+    "stop_lat": 13.12454,
+    "stop_lon": 80.24707
+  },
+  "7066": {
+    "stop_id": "7066",
+    "stop_name": "Tube Products Of India",
+    "stop_lat": 13.12387,
+    "stop_lon": 80.11342
+  },
+  "7069": {
+    "stop_id": "7069",
+    "stop_name": "Agasthiya Theatre",
+    "stop_lat": 13.12396,
+    "stop_lon": 80.2883
+  },
+  "7067": {
+    "stop_id": "7067",
+    "stop_name": "Welding Shop Kolathur",
+    "stop_lat": 13.1239,
+    "stop_lon": 80.22238
+  },
+  "7072": {
+    "stop_id": "7072",
+    "stop_name": "Agasthiya Theatre",
+    "stop_lat": 13.12399,
+    "stop_lon": 80.28822
+  },
+  "7071": {
+    "stop_id": "7071",
+    "stop_name": "Welding Shop Kolathur",
+    "stop_lat": 13.12401,
+    "stop_lon": 80.22206
+  },
+  "7078": {
+    "stop_id": "7078",
+    "stop_name": "Stedford Hospital",
+    "stop_lat": 13.12441,
+    "stop_lon": 80.14358
+  },
+  "7079": {
+    "stop_id": "7079",
+    "stop_name": "Stedford Hospital",
+    "stop_lat": 13.12449,
+    "stop_lon": 80.14366
+  },
+  "7085": {
+    "stop_id": "7085",
+    "stop_name": "Erukancherry",
+    "stop_lat": 13.12466,
+    "stop_lon": 80.2472
+  },
+  "7107": {
+    "stop_id": "7107",
+    "stop_name": "Murugappa Polytechnic",
+    "stop_lat": 13.12579,
+    "stop_lon": 80.11913
+  },
+  "7109": {
+    "stop_id": "7109",
+    "stop_name": "Murugappa Polytechnic",
+    "stop_lat": 13.12586,
+    "stop_lon": 80.11875
+  },
+  "7111": {
+    "stop_id": "7111",
+    "stop_name": "Moogambigai Kolathur",
+    "stop_lat": 13.12594,
+    "stop_lon": 80.21945
+  },
+  "7114": {
+    "stop_id": "7114",
+    "stop_name": "Moogambigai Kolathur",
+    "stop_lat": 13.12606,
+    "stop_lon": 80.21947
+  },
+  "7129": {
+    "stop_id": "7129",
+    "stop_name": "Oragadam",
+    "stop_lat": 13.12708,
+    "stop_lon": 80.15351
+  },
+  "7139": {
+    "stop_id": "7139",
+    "stop_name": "Saraswathi Nagar Cth Salai",
+    "stop_lat": 13.12805,
+    "stop_lon": 80.13965
+  },
+  "7140": {
+    "stop_id": "7140",
+    "stop_name": "Saraswathi Nagar Cth Salai",
+    "stop_lat": 13.12808,
+    "stop_lon": 80.13988
+  },
+  "7150": {
+    "stop_id": "7150",
+    "stop_name": "Moolakadai",
+    "stop_lat": 13.12867,
+    "stop_lon": 80.2422
+  },
+  "7160": {
+    "stop_id": "7160",
+    "stop_name": "Vaishnavi Nagar",
+    "stop_lat": 13.12961,
+    "stop_lon": 80.12507
+  },
+  "7173": {
+    "stop_id": "7173",
+    "stop_name": "Retteri Junction",
+    "stop_lat": 13.13003,
+    "stop_lon": 80.2143
+  },
+  "7177": {
+    "stop_id": "7177",
+    "stop_name": "Pudur",
+    "stop_lat": 13.13029,
+    "stop_lon": 80.15856
+  },
+  "7179": {
+    "stop_id": "7179",
+    "stop_name": "Manikandapuram",
+    "stop_lat": 13.13042,
+    "stop_lon": 80.13633
+  },
+  "7181": {
+    "stop_id": "7181",
+    "stop_name": "Manikandapuram",
+    "stop_lat": 13.13065,
+    "stop_lon": 80.13635
+  },
+  "7188": {
+    "stop_id": "7188",
+    "stop_name": "Thirumullaivoyal",
+    "stop_lat": 13.13086,
+    "stop_lon": 80.13108
+  },
+  "7287": {
+    "stop_id": "7287",
+    "stop_name": "Vinayagapuram",
+    "stop_lat": 13.13952,
+    "stop_lon": 80.20625
+  },
+  "7199": {
+    "stop_id": "7199",
+    "stop_name": "Kallikuppam",
+    "stop_lat": 13.13206,
+    "stop_lon": 80.17183
+  },
+  "7197": {
+    "stop_id": "7197",
+    "stop_name": "Wireless Company",
+    "stop_lat": 13.13188,
+    "stop_lon": 80.16532
+  },
+  "7216": {
+    "stop_id": "7216",
+    "stop_name": "Kallikuppam Tea Kadai Bus Stop",
+    "stop_lat": 13.13325,
+    "stop_lon": 80.17368
+  },
+  "10400": {
+    "stop_id": "10400",
+    "stop_name": "Lourdes School",
+    "stop_lat": 13.11004,
+    "stop_lon": 80.24117
+  },
+  "10402": {
+    "stop_id": "10402",
+    "stop_name": "Lourdes School",
+    "stop_lat": 13.11028,
+    "stop_lon": 80.24099
+  },
+  "7227": {
+    "stop_id": "7227",
+    "stop_name": "Shekar Shesha Mahal",
+    "stop_lat": 13.13425,
+    "stop_lon": 80.21035
+  },
+  "7228": {
+    "stop_id": "7228",
+    "stop_name": "Shekar Shesha Mahal",
+    "stop_lat": 13.13427,
+    "stop_lon": 80.21046
+  },
+  "10461": {
+    "stop_id": "10461",
+    "stop_name": "Tondiarpet Bus Depot",
+    "stop_lat": 13.13195,
+    "stop_lon": 80.29183
+  },
+  "4849": {
+    "stop_id": "4849",
+    "stop_name": "Triplicane",
+    "stop_lat": 13.05821,
+    "stop_lon": 80.27777
+  },
+  "7246": {
+    "stop_id": "7246",
+    "stop_name": "Secretary Colony",
+    "stop_lat": 13.13559,
+    "stop_lon": 80.20965
+  },
+  "7251": {
+    "stop_id": "7251",
+    "stop_name": "Kanagachathiram",
+    "stop_lat": 13.13648,
+    "stop_lon": 80.23099
+  },
+  "7248": {
+    "stop_id": "7248",
+    "stop_name": "Secretary Colony",
+    "stop_lat": 13.13585,
+    "stop_lon": 80.2093
+  },
+  "7256": {
+    "stop_id": "7256",
+    "stop_name": "Kanagachathiram",
+    "stop_lat": 13.13692,
+    "stop_lon": 80.23066
+  },
+  "7278": {
+    "stop_id": "7278",
+    "stop_name": "Kalpana Lamps",
+    "stop_lat": 13.13899,
+    "stop_lon": 80.22791
+  },
+  "4942": {
+    "stop_id": "4942",
+    "stop_name": "Vadapalani Bus Stand",
+    "stop_lat": 13.04919,
+    "stop_lon": 80.20705
+  },
+  "7294": {
+    "stop_id": "7294",
+    "stop_name": "Vinayagapuram",
+    "stop_lat": 13.13985,
+    "stop_lon": 80.20582
+  },
+  "7304": {
+    "stop_id": "7304",
+    "stop_name": "Shanmugapuram",
+    "stop_lat": 13.14064,
+    "stop_lon": 80.18081
+  },
+  "7307": {
+    "stop_id": "7307",
+    "stop_name": "Shanmugapuram",
+    "stop_lat": 13.14081,
+    "stop_lon": 80.18082
+  },
+  "7332": {
+    "stop_id": "7332",
+    "stop_name": "Sivaprakasam Nagar",
+    "stop_lat": 13.14248,
+    "stop_lon": 80.18552
+  },
+  "7333": {
+    "stop_id": "7333",
+    "stop_name": "Sivaprakasam Nagar",
+    "stop_lat": 13.14282,
+    "stop_lon": 80.18581
+  },
+  "7344": {
+    "stop_id": "7344",
+    "stop_name": "Surapet",
+    "stop_lat": 13.14423,
+    "stop_lon": 80.18823
+  },
+  "7345": {
+    "stop_id": "7345",
+    "stop_name": "Surapet",
+    "stop_lat": 13.14424,
+    "stop_lon": 80.18817
+  },
+  "7348": {
+    "stop_id": "7348",
+    "stop_name": "Madhavaram Rountana",
+    "stop_lat": 13.14504,
+    "stop_lon": 80.21931
+  },
+  "7387": {
+    "stop_id": "7387",
+    "stop_name": "Kathirvedu",
+    "stop_lat": 13.14971,
+    "stop_lon": 80.20417
+  },
+  "7388": {
+    "stop_id": "7388",
+    "stop_name": "Kathirvedu",
+    "stop_lat": 13.15005,
+    "stop_lon": 80.20432
+  },
+  "7394": {
+    "stop_id": "7394",
+    "stop_name": "Velammal College",
+    "stop_lat": 13.15078,
+    "stop_lon": 80.19151
+  },
+  "7395": {
+    "stop_id": "7395",
+    "stop_name": "Velammal College",
+    "stop_lat": 13.15084,
+    "stop_lon": 80.19143
+  },
+  "7421": {
+    "stop_id": "7421",
+    "stop_name": "Chocolate Company",
+    "stop_lat": 13.15376,
+    "stop_lon": 80.19474
+  },
+  "7427": {
+    "stop_id": "7427",
+    "stop_name": "Chocolate Company",
+    "stop_lat": 13.15394,
+    "stop_lon": 80.1946
+  },
+  "7453": {
+    "stop_id": "7453",
+    "stop_name": "Puzhal Camp",
+    "stop_lat": 13.15804,
+    "stop_lon": 80.20397
+  },
+  "5301": {
+    "stop_id": "5301",
+    "stop_name": "War Memorial",
+    "stop_lat": 13.07317,
+    "stop_lon": 80.28533
+  },
+  "7455": {
+    "stop_id": "7455",
+    "stop_name": "Puzhal Camp",
+    "stop_lat": 13.15821,
+    "stop_lon": 80.2031
+  },
+  "5285": {
+    "stop_id": "5285",
+    "stop_name": "Vyasarpadi Ashok Pillar",
+    "stop_lat": 13.11542,
+    "stop_lon": 80.26575
+  },
+  "5288": {
+    "stop_id": "5288",
+    "stop_name": "Vyasarpadi Market",
+    "stop_lat": 13.11475,
+    "stop_lon": 80.26357
+  },
+  "7603": {
+    "stop_id": "7603",
+    "stop_name": "Sri Nallaghu Polytechnic College",
+    "stop_lat": 13.17877,
+    "stop_lon": 80.19489
+  },
+  "7716": {
+    "stop_id": "7716",
+    "stop_name": "Redhills Bus Terminus",
+    "stop_lat": 13.19289,
+    "stop_lon": 80.18374
+  },
+  "8912": {
+    "stop_id": "8912",
+    "stop_name": "Besant Nagar",
+    "stop_lat": 12.99572,
+    "stop_lon": 80.26742
+  },
+  "8914": {
+    "stop_id": "8914",
+    "stop_name": "Andakuppam",
+    "stop_lat": 12.99593,
+    "stop_lon": 80.11006
+  },
+  "8915": {
+    "stop_id": "8915",
+    "stop_name": "Rbi Quarters",
+    "stop_lat": 12.99591,
+    "stop_lon": 80.26516
+  },
+  "8916": {
+    "stop_id": "8916",
+    "stop_name": "Andakuppam",
+    "stop_lat": 12.99596,
+    "stop_lon": 80.1096
+  },
+  "8918": {
+    "stop_id": "8918",
+    "stop_name": "Rbi Quarters",
+    "stop_lat": 12.99606,
+    "stop_lon": 80.26495
+  },
+  "8922": {
+    "stop_id": "8922",
+    "stop_name": "Besant Nagar",
+    "stop_lat": 12.99622,
+    "stop_lon": 80.26764
+  },
+  "8923": {
+    "stop_id": "8923",
+    "stop_name": "Vannandurai",
+    "stop_lat": 12.99636,
+    "stop_lon": 80.26238
+  },
+  "8932": {
+    "stop_id": "8932",
+    "stop_name": "Vellacherry Check Post",
+    "stop_lat": 12.99716,
+    "stop_lon": 80.21639
+  },
+  "9240": {
+    "stop_id": "9240",
+    "stop_name": "Kk Nagar Telephone Exchange Jaffarkhanpet",
+    "stop_lat": 13.03165,
+    "stop_lon": 80.2093
+  },
+  "8924": {
+    "stop_id": "8924",
+    "stop_name": "Shasthri Nagar",
+    "stop_lat": 12.9966,
+    "stop_lon": 80.25927
+  },
+  "8937": {
+    "stop_id": "8937",
+    "stop_name": "Vellacherry Check Post",
+    "stop_lat": 12.99721,
+    "stop_lon": 80.21659
+  },
+  "8949": {
+    "stop_id": "8949",
+    "stop_name": "Besant Nagar Water Tank",
+    "stop_lat": 13.00027,
+    "stop_lon": 80.26684
+  },
+  "8972": {
+    "stop_id": "8972",
+    "stop_name": "Olcott Memorial Higher Secondary School",
+    "stop_lat": 13.00324,
+    "stop_lon": 80.26879
+  },
+  "8964": {
+    "stop_id": "8964",
+    "stop_name": "St Thomas Mount Head Post Office",
+    "stop_lat": 13.00185,
+    "stop_lon": 80.19613
+  },
+  "8966": {
+    "stop_id": "8966",
+    "stop_name": "St Thomas Mount Head Post Office",
+    "stop_lat": 13.00186,
+    "stop_lon": 80.1971
+  },
+  "8976": {
+    "stop_id": "8976",
+    "stop_name": "Olcott Memorial Higher Secondary School",
+    "stop_lat": 13.00345,
+    "stop_lon": 80.26869
+  },
+  "8995": {
+    "stop_id": "8995",
+    "stop_name": "Kolachery",
+    "stop_lat": 13.00653,
+    "stop_lon": 80.10036
+  },
+  "8998": {
+    "stop_id": "8998",
+    "stop_name": "Kolachery",
+    "stop_lat": 13.0066,
+    "stop_lon": 80.10044
+  },
+  "8988": {
+    "stop_id": "8988",
+    "stop_name": "Kannigapuram",
+    "stop_lat": 13.00511,
+    "stop_lon": 80.22041
+  },
+  "9001": {
+    "stop_id": "9001",
+    "stop_name": "Avvai Home",
+    "stop_lat": 13.00738,
+    "stop_lon": 80.26142
+  },
+  "9003": {
+    "stop_id": "9003",
+    "stop_name": "Avvai Home",
+    "stop_lat": 13.0076,
+    "stop_lon": 80.26167
+  },
+  "9008": {
+    "stop_id": "9008",
+    "stop_name": "Arunachalapuram",
+    "stop_lat": 13.00874,
+    "stop_lon": 80.25899
+  },
+  "9005": {
+    "stop_id": "9005",
+    "stop_name": "Guindy Railway Station",
+    "stop_lat": 13.00796,
+    "stop_lon": 80.21309
+  },
+  "9021": {
+    "stop_id": "9021",
+    "stop_name": "Halda",
+    "stop_lat": 13.0105,
+    "stop_lon": 80.22285
+  },
+  "9041": {
+    "stop_id": "9041",
+    "stop_name": "Sivanthangal",
+    "stop_lat": 13.01212,
+    "stop_lon": 80.10241
+  },
+  "9042": {
+    "stop_id": "9042",
+    "stop_name": "Sivanthangal",
+    "stop_lat": 13.0122,
+    "stop_lon": 80.10228
+  },
+  "9052": {
+    "stop_id": "9052",
+    "stop_name": "Contonment Cemetery",
+    "stop_lat": 13.01436,
+    "stop_lon": 80.19361
+  },
+  "9055": {
+    "stop_id": "9055",
+    "stop_name": "Cipet",
+    "stop_lat": 13.01455,
+    "stop_lon": 80.20484
+  },
+  "9056": {
+    "stop_id": "9056",
+    "stop_name": "Contonment Cemetery",
+    "stop_lat": 13.01457,
+    "stop_lon": 80.19306
+  },
+  "9059": {
+    "stop_id": "9059",
+    "stop_name": "Cipet",
+    "stop_lat": 13.01471,
+    "stop_lon": 80.20444
+  },
+  "9081": {
+    "stop_id": "9081",
+    "stop_name": "Sikkarayapuram",
+    "stop_lat": 13.01798,
+    "stop_lon": 80.1028
+  },
+  "9083": {
+    "stop_id": "9083",
+    "stop_name": "Sikkarayapuram",
+    "stop_lat": 13.01809,
+    "stop_lon": 80.10271
+  },
+  "9097": {
+    "stop_id": "9097",
+    "stop_name": "Music College Annamalai Puram",
+    "stop_lat": 13.01914,
+    "stop_lon": 80.26359
+  },
+  "9102": {
+    "stop_id": "9102",
+    "stop_name": "Ayyappa Temple",
+    "stop_lat": 13.01972,
+    "stop_lon": 80.26823
+  },
+  "9106": {
+    "stop_id": "9106",
+    "stop_name": "Muthukumaran Hospital",
+    "stop_lat": 13.01985,
+    "stop_lon": 80.10447
+  },
+  "9108": {
+    "stop_id": "9108",
+    "stop_name": "Muthukumaran Hospital",
+    "stop_lat": 13.01998,
+    "stop_lon": 80.10438
+  },
+  "9128": {
+    "stop_id": "9128",
+    "stop_name": "Mrc Nagar",
+    "stop_lat": 13.02108,
+    "stop_lon": 80.27014
+  },
+  "9136": {
+    "stop_id": "9136",
+    "stop_name": "Mrc Nagar",
+    "stop_lat": 13.02148,
+    "stop_lon": 80.27037
+  },
+  "9151": {
+    "stop_id": "9151",
+    "stop_name": "Kozhumanivakkam",
+    "stop_lat": 13.02236,
+    "stop_lon": 80.10681
+  },
+  "9157": {
+    "stop_id": "9157",
+    "stop_name": "Kozhumanivakkam",
+    "stop_lat": 13.02256,
+    "stop_lon": 80.10681
+  },
+  "9174": {
+    "stop_id": "9174",
+    "stop_name": "Kalaimagal Nagar",
+    "stop_lat": 13.0243,
+    "stop_lon": 80.20665
+  },
+  "9187": {
+    "stop_id": "9187",
+    "stop_name": "Munipillai Chathiram",
+    "stop_lat": 13.02601,
+    "stop_lon": 80.23143
+  },
+  "9176": {
+    "stop_id": "9176",
+    "stop_name": "Kalaimagal Nagar",
+    "stop_lat": 13.02456,
+    "stop_lon": 80.20703
+  },
+  "9197": {
+    "stop_id": "9197",
+    "stop_name": "Pattur Koot Road",
+    "stop_lat": 13.02721,
+    "stop_lon": 80.11092
+  },
+  "9209": {
+    "stop_id": "9209",
+    "stop_name": "Kasi Theatre",
+    "stop_lat": 13.0292,
+    "stop_lon": 80.20888
+  },
+  "9210": {
+    "stop_id": "9210",
+    "stop_name": "Kasi Theatre",
+    "stop_lat": 13.0293,
+    "stop_lon": 80.20876
+  },
+  "9226": {
+    "stop_id": "9226",
+    "stop_name": "Intercity Bus Stop",
+    "stop_lat": 13.03133,
+    "stop_lon": 80.21571
+  },
+  "9236": {
+    "stop_id": "9236",
+    "stop_name": "Kk Nagar Telephone Exchange Jaffarkhanpet",
+    "stop_lat": 13.03161,
+    "stop_lon": 80.20959
+  },
+  "9250": {
+    "stop_id": "9250",
+    "stop_name": "Mangadu",
+    "stop_lat": 13.03183,
+    "stop_lon": 80.11124
+  },
+  "9290": {
+    "stop_id": "9290",
+    "stop_name": "Porur Arcot Road",
+    "stop_lat": 13.03551,
+    "stop_lon": 80.15649
+  },
+  "9315": {
+    "stop_id": "9315",
+    "stop_name": "Karambakkam",
+    "stop_lat": 13.03739,
+    "stop_lon": 80.15893
+  },
+  "9320": {
+    "stop_id": "9320",
+    "stop_name": "Gangai Amman Kovil",
+    "stop_lat": 13.03812,
+    "stop_lon": 80.11305
+  },
+  "9319": {
+    "stop_id": "9319",
+    "stop_name": "Gangai Amman Kovil",
+    "stop_lat": 13.0381,
+    "stop_lon": 80.11319
+  },
+  "9322": {
+    "stop_id": "9322",
+    "stop_name": "Lakshmi Nagar",
+    "stop_lat": 13.03833,
+    "stop_lon": 80.16502
+  },
+  "9326": {
+    "stop_id": "9326",
+    "stop_name": "Jai Garden",
+    "stop_lat": 13.03879,
+    "stop_lon": 80.16873
+  },
+  "9329": {
+    "stop_id": "9329",
+    "stop_name": "Jai Garden",
+    "stop_lat": 13.03886,
+    "stop_lon": 80.1683
+  },
+  "9354": {
+    "stop_id": "9354",
+    "stop_name": "Anjugam School",
+    "stop_lat": 13.0413,
+    "stop_lon": 80.22169
+  },
+  "9359": {
+    "stop_id": "9359",
+    "stop_name": "Kesavardhini",
+    "stop_lat": 13.04189,
+    "stop_lon": 80.17795
+  },
+  "9351": {
+    "stop_id": "9351",
+    "stop_name": "Valasaravakkam",
+    "stop_lat": 13.04104,
+    "stop_lon": 80.1737
+  },
+  "9352": {
+    "stop_id": "9352",
+    "stop_name": "Valasaravakkam",
+    "stop_lat": 13.0412,
+    "stop_lon": 80.17357
+  },
+  "9362": {
+    "stop_id": "9362",
+    "stop_name": "Kesavardhini",
+    "stop_lat": 13.04209,
+    "stop_lon": 80.1781
+  },
+  "9373": {
+    "stop_id": "9373",
+    "stop_name": "Kumananchavadi",
+    "stop_lat": 13.0439,
+    "stop_lon": 80.11534
+  },
+  "9374": {
+    "stop_id": "9374",
+    "stop_name": "Porur Toll Plaza",
+    "stop_lat": 13.04399,
+    "stop_lon": 80.14943
+  },
+  "9375": {
+    "stop_id": "9375",
+    "stop_name": "Kumananchavadi",
+    "stop_lat": 13.04398,
+    "stop_lon": 80.11521
+  },
+  "9384": {
+    "stop_id": "9384",
+    "stop_name": "New Woodlands",
+    "stop_lat": 13.04494,
+    "stop_lon": 80.26283
+  },
+  "9371": {
+    "stop_id": "9371",
+    "stop_name": "Porur Toll Plaza",
+    "stop_lat": 13.04348,
+    "stop_lon": 80.14971
+  },
+  "9392": {
+    "stop_id": "9392",
+    "stop_name": "Karayanchavadi",
+    "stop_lat": 13.04629,
+    "stop_lon": 80.11204
+  },
+  "9393": {
+    "stop_id": "9393",
+    "stop_name": "Virugambakkam",
+    "stop_lat": 13.04645,
+    "stop_lon": 80.19011
+  },
+  "9398": {
+    "stop_id": "9398",
+    "stop_name": "Vadapalani",
+    "stop_lat": 13.04703,
+    "stop_lon": 80.21218
+  },
+  "9404": {
+    "stop_id": "9404",
+    "stop_name": "Avichi School",
+    "stop_lat": 13.04752,
+    "stop_lon": 80.19777
+  },
+  "9422": {
+    "stop_id": "9422",
+    "stop_name": "Lady Willingdon College Of Education",
+    "stop_lat": 13.04854,
+    "stop_lon": 80.28045
+  },
+  "9428": {
+    "stop_id": "9428",
+    "stop_name": "Kallarai",
+    "stop_lat": 13.04934,
+    "stop_lon": 80.10559
+  },
+  "9436": {
+    "stop_id": "9436",
+    "stop_name": "Poonamallee Government Hospital",
+    "stop_lat": 13.05036,
+    "stop_lon": 80.09946
+  },
+  "9454": {
+    "stop_id": "9454",
+    "stop_name": "Josiyar Street",
+    "stop_lat": 13.05289,
+    "stop_lon": 80.24515
+  },
+  "9464": {
+    "stop_id": "9464",
+    "stop_name": "New College",
+    "stop_lat": 13.05407,
+    "stop_lon": 80.26108
+  },
+  "9466": {
+    "stop_id": "9466",
+    "stop_name": "New College",
+    "stop_lat": 13.05421,
+    "stop_lon": 80.26155
+  },
+  "9488": {
+    "stop_id": "9488",
+    "stop_name": "Kelet High School",
+    "stop_lat": 13.0573,
+    "stop_lon": 80.27405
+  },
+  "9490": {
+    "stop_id": "9490",
+    "stop_name": "Kelet High School",
+    "stop_lat": 13.05737,
+    "stop_lon": 80.27397
+  },
+  "9491": {
+    "stop_id": "9491",
+    "stop_name": "Income Tax Office",
+    "stop_lat": 13.05737,
+    "stop_lon": 80.24865
+  },
+  "9511": {
+    "stop_id": "9511",
+    "stop_name": "Triplicane Post Office",
+    "stop_lat": 13.0605,
+    "stop_lon": 80.27436
+  },
+  "9524": {
+    "stop_id": "9524",
+    "stop_name": "Vathal Thottam",
+    "stop_lat": 13.06205,
+    "stop_lon": 80.11299
+  },
+  "9526": {
+    "stop_id": "9526",
+    "stop_name": "Vathal Thottam",
+    "stop_lat": 13.0623,
+    "stop_lon": 80.11279
+  },
+  "9542": {
+    "stop_id": "9542",
+    "stop_name": "Maduravoyal Post Office",
+    "stop_lat": 13.06484,
+    "stop_lon": 80.17184
+  },
+  "9557": {
+    "stop_id": "9557",
+    "stop_name": "Sa Engineering College",
+    "stop_lat": 13.06619,
+    "stop_lon": 80.11244
+  },
+  "9558": {
+    "stop_id": "9558",
+    "stop_name": "Sa Engineering College",
+    "stop_lat": 13.0663,
+    "stop_lon": 80.11256
+  },
+  "9547": {
+    "stop_id": "9547",
+    "stop_name": "Adham Market",
+    "stop_lat": 13.06545,
+    "stop_lon": 80.27384
+  },
+  "9553": {
+    "stop_id": "9553",
+    "stop_name": "Adham Market",
+    "stop_lat": 13.06576,
+    "stop_lon": 80.27371
+  },
+  "9563": {
+    "stop_id": "9563",
+    "stop_name": "Maduravoyal Ration Shop",
+    "stop_lat": 13.06681,
+    "stop_lon": 80.17526
+  },
+  "9566": {
+    "stop_id": "9566",
+    "stop_name": "Maduravoyal Ration Shop",
+    "stop_lat": 13.06706,
+    "stop_lon": 80.17509
+  },
+  "9580": {
+    "stop_id": "9580",
+    "stop_name": "Vengaya Mandi",
+    "stop_lat": 13.06977,
+    "stop_lon": 80.1817
+  },
+  "9581": {
+    "stop_id": "9581",
+    "stop_name": "Vengaya Mandi",
+    "stop_lat": 13.07005,
+    "stop_lon": 80.18155
+  },
+  "9584": {
+    "stop_id": "9584",
+    "stop_name": "Veeraraghavapuram",
+    "stop_lat": 13.07051,
+    "stop_lon": 80.11275
+  },
+  "9593": {
+    "stop_id": "9593",
+    "stop_name": "Nerkundram",
+    "stop_lat": 13.07151,
+    "stop_lon": 80.1865
+  },
+  "9596": {
+    "stop_id": "9596",
+    "stop_name": "Mayor Kabali Moorthy Road",
+    "stop_lat": 13.07205,
+    "stop_lon": 80.27392
+  },
+  "9597": {
+    "stop_id": "9597",
+    "stop_name": "Koyambedu Chathiram",
+    "stop_lat": 13.07207,
+    "stop_lon": 80.20192
+  },
+  "9609": {
+    "stop_id": "9609",
+    "stop_name": "Commissioner Office",
+    "stop_lat": 13.0737,
+    "stop_lon": 80.26172
+  },
+  "9614": {
+    "stop_id": "9614",
+    "stop_name": "Peeter School",
+    "stop_lat": 13.0743,
+    "stop_lon": 80.25304
+  },
+  "9615": {
+    "stop_id": "9615",
+    "stop_name": "Mettukulam",
+    "stop_lat": 13.07433,
+    "stop_lon": 80.19249
+  },
+  "9618": {
+    "stop_id": "9618",
+    "stop_name": "Aminjikarai Market",
+    "stop_lat": 13.07467,
+    "stop_lon": 80.23061
+  },
+  "9621": {
+    "stop_id": "9621",
+    "stop_name": "Baby Hospital",
+    "stop_lat": 13.07484,
+    "stop_lon": 80.25651
+  },
+  "9612": {
+    "stop_id": "9612",
+    "stop_name": "Koyambedu Chathiram",
+    "stop_lat": 13.07403,
+    "stop_lon": 80.19987
+  },
+  "9623": {
+    "stop_id": "9623",
+    "stop_name": "Panchayat Board",
+    "stop_lat": 13.07489,
+    "stop_lon": 80.11176
+  },
+  "9624": {
+    "stop_id": "9624",
+    "stop_name": "Chindathiri Pettai Police Station",
+    "stop_lat": 13.07492,
+    "stop_lon": 80.2714
+  },
+  "9627": {
+    "stop_id": "9627",
+    "stop_name": "Rohini Theatre",
+    "stop_lat": 13.07504,
+    "stop_lon": 80.19558
+  },
+  "9628": {
+    "stop_id": "9628",
+    "stop_name": "Rohini Theatre",
+    "stop_lat": 13.07534,
+    "stop_lon": 80.19582
+  },
+  "9632": {
+    "stop_id": "9632",
+    "stop_name": "Potti Kadai",
+    "stop_lat": 13.07554,
+    "stop_lon": 80.26889
+  },
+  "9635": {
+    "stop_id": "9635",
+    "stop_name": "Dg Vaishnava College",
+    "stop_lat": 13.07591,
+    "stop_lon": 80.21332
+  },
+  "9638": {
+    "stop_id": "9638",
+    "stop_name": "Dg Vaishnava College",
+    "stop_lat": 13.07617,
+    "stop_lon": 80.21335
+  },
+  "9640": {
+    "stop_id": "9640",
+    "stop_name": "Albert Theatre",
+    "stop_lat": 13.07534,
+    "stop_lon": 80.26396
+  },
+  "9641": {
+    "stop_id": "9641",
+    "stop_name": "Chindadripet Podikkadai",
+    "stop_lat": 13.07649,
+    "stop_lon": 80.26631
+  },
+  "9642": {
+    "stop_id": "9642",
+    "stop_name": "Taylors Road",
+    "stop_lat": 13.07659,
+    "stop_lon": 80.23737
+  },
+  "9647": {
+    "stop_id": "9647",
+    "stop_name": "Ega Theatre",
+    "stop_lat": 13.07703,
+    "stop_lon": 80.24003
+  },
+  "9648": {
+    "stop_id": "9648",
+    "stop_name": "Arumbakkam Post Office",
+    "stop_lat": 13.07706,
+    "stop_lon": 80.21059
+  },
+  "9649": {
+    "stop_id": "9649",
+    "stop_name": "Ega Theatre",
+    "stop_lat": 13.07717,
+    "stop_lon": 80.23953
+  },
+  "9650": {
+    "stop_id": "9650",
+    "stop_name": "Arumbakkam Post Office",
+    "stop_lat": 13.0773,
+    "stop_lon": 80.21051
+  },
+  "9659": {
+    "stop_id": "9659",
+    "stop_name": "Kmc Hospital",
+    "stop_lat": 13.07797,
+    "stop_lon": 80.24412
+  },
+  "9661": {
+    "stop_id": "9661",
+    "stop_name": "Neyveli House",
+    "stop_lat": 13.07807,
+    "stop_lon": 80.24692
+  },
+  "9663": {
+    "stop_id": "9663",
+    "stop_name": "Kaduvetti",
+    "stop_lat": 13.07824,
+    "stop_lon": 80.11062
+  },
+  "9664": {
+    "stop_id": "9664",
+    "stop_name": "Kaduvetti",
+    "stop_lat": 13.07827,
+    "stop_lon": 80.11048
+  },
+  "9668": {
+    "stop_id": "9668",
+    "stop_name": "Sangam Theatre",
+    "stop_lat": 13.07865,
+    "stop_lon": 80.24988
+  },
+  "9671": {
+    "stop_id": "9671",
+    "stop_name": "Sangam Theatre",
+    "stop_lat": 13.0789,
+    "stop_lon": 80.25
+  },
+  "9672": {
+    "stop_id": "9672",
+    "stop_name": "Dasaprakash",
+    "stop_lat": 13.07894,
+    "stop_lon": 80.25371
+  },
+  "9681": {
+    "stop_id": "9681",
+    "stop_name": "Thinathanthi",
+    "stop_lat": 13.08032,
+    "stop_lon": 80.26363
+  },
+  "9675": {
+    "stop_id": "9675",
+    "stop_name": "Y W C A",
+    "stop_lat": 13.07939,
+    "stop_lon": 80.25946
+  },
+  "9686": {
+    "stop_id": "9686",
+    "stop_name": "Thinathanthi",
+    "stop_lat": 13.0805,
+    "stop_lon": 80.26341
+  },
+  "9703": {
+    "stop_id": "9703",
+    "stop_name": "Melpakkam",
+    "stop_lat": 13.08167,
+    "stop_lon": 80.10932
+  },
+  "9713": {
+    "stop_id": "9713",
+    "stop_name": "R B I Parrys",
+    "stop_lat": 13.08236,
+    "stop_lon": 80.28905
+  },
+  "9715": {
+    "stop_id": "9715",
+    "stop_name": "R B I Parrys",
+    "stop_lat": 13.08249,
+    "stop_lon": 80.28883
+  },
+  "9717": {
+    "stop_id": "9717",
+    "stop_name": "Melpakkam",
+    "stop_lat": 13.08254,
+    "stop_lon": 80.10865
+  },
+  "9731": {
+    "stop_id": "9731",
+    "stop_name": "Periyamedu",
+    "stop_lat": 13.0837,
+    "stop_lon": 80.27067
+  },
+  "9751": {
+    "stop_id": "9751",
+    "stop_name": "High Court",
+    "stop_lat": 13.08528,
+    "stop_lon": 80.28445
+  },
+  "9766": {
+    "stop_id": "9766",
+    "stop_name": "Paruthipattu Road Junction",
+    "stop_lat": 13.08656,
+    "stop_lon": 80.10868
+  },
+  "9775": {
+    "stop_id": "9775",
+    "stop_name": "Golden Flats",
+    "stop_lat": 13.08818,
+    "stop_lon": 80.17802
+  },
+  "9776": {
+    "stop_id": "9776",
+    "stop_name": "Flower Bazzar",
+    "stop_lat": 13.0883,
+    "stop_lon": 80.28134
+  },
+  "9789": {
+    "stop_id": "9789",
+    "stop_name": "Mogaipair Road Junction",
+    "stop_lat": 13.08918,
+    "stop_lon": 80.16959
+  },
+  "9793": {
+    "stop_id": "9793",
+    "stop_name": "Parrys Corner",
+    "stop_lat": 13.0896,
+    "stop_lon": 80.29078
+  },
+  "9804": {
+    "stop_id": "9804",
+    "stop_name": "Nehru Market",
+    "stop_lat": 13.09075,
+    "stop_lon": 80.26962
+  },
+  "9805": {
+    "stop_id": "9805",
+    "stop_name": "Parrys Corner",
+    "stop_lat": 13.09077,
+    "stop_lon": 80.29099
+  },
+  "9826": {
+    "stop_id": "9826",
+    "stop_name": "Natraj Theatre",
+    "stop_lat": 13.09329,
+    "stop_lon": 80.26871
+  },
+  "9828": {
+    "stop_id": "9828",
+    "stop_name": "Iyankulam",
+    "stop_lat": 13.09362,
+    "stop_lon": 80.10847
+  },
+  "9836": {
+    "stop_id": "9836",
+    "stop_name": "Iyankulam",
+    "stop_lat": 13.09407,
+    "stop_lon": 80.1083
+  },
+  "9843": {
+    "stop_id": "9843",
+    "stop_name": "Beach Station",
+    "stop_lat": 13.09453,
+    "stop_lon": 80.29224
+  },
+  "9862": {
+    "stop_id": "9862",
+    "stop_name": "Collector Office",
+    "stop_lat": 13.09621,
+    "stop_lon": 80.29299
+  },
+  "9863": {
+    "stop_id": "9863",
+    "stop_name": "Collector Office",
+    "stop_lat": 13.09629,
+    "stop_lon": 80.2928
+  },
+  "9896": {
+    "stop_id": "9896",
+    "stop_name": "Power House Basin Bridge",
+    "stop_lat": 13.09808,
+    "stop_lon": 80.26845
+  },
+  "9899": {
+    "stop_id": "9899",
+    "stop_name": "Power House Basin Bridge",
+    "stop_lat": 13.09814,
+    "stop_lon": 80.2683
+  },
+  "9903": {
+    "stop_id": "9903",
+    "stop_name": "Govardanagiri",
+    "stop_lat": 13.09841,
+    "stop_lon": 80.10838
+  },
+  "9905": {
+    "stop_id": "9905",
+    "stop_name": "Govardanagiri",
+    "stop_lat": 13.09848,
+    "stop_lon": 80.10825
+  },
+  "9908": {
+    "stop_id": "9908",
+    "stop_name": "Uppukarpettai",
+    "stop_lat": 13.0986,
+    "stop_lon": 80.26612
+  },
+  "9909": {
+    "stop_id": "9909",
+    "stop_name": "Uppukarpettai",
+    "stop_lat": 13.09858,
+    "stop_lon": 80.26685
+  },
+  "9914": {
+    "stop_id": "9914",
+    "stop_name": "Puliyanthopu Tb Hospital",
+    "stop_lat": 13.09917,
+    "stop_lon": 80.26331
+  },
+  "9920": {
+    "stop_id": "9920",
+    "stop_name": "Ambattur Industrial Estate",
+    "stop_lat": 13.0995,
+    "stop_lon": 80.16942
+  },
+  "9922": {
+    "stop_id": "9922",
+    "stop_name": "Pulianthope Police Station P1",
+    "stop_lat": 13.10028,
+    "stop_lon": 80.25994
+  },
+  "9927": {
+    "stop_id": "9927",
+    "stop_name": "Chengalpet",
+    "stop_lat": 12.69104,
+    "stop_lon": 79.98033
+  },
+  "9941": {
+    "stop_id": "9941",
+    "stop_name": "Tirutheri Sathya Nagar",
+    "stop_lat": 12.74994,
+    "stop_lon": 79.99774
+  },
+  "9938": {
+    "stop_id": "9938",
+    "stop_name": "Mahendira World City Or Chettipunyam",
+    "stop_lat": 12.7433,
+    "stop_lon": 79.99266
+  },
+  "9939": {
+    "stop_id": "9939",
+    "stop_name": "Mahendira World City Or Chettipunyam",
+    "stop_lat": 12.74377,
+    "stop_lon": 79.99257
+  },
+  "9940": {
+    "stop_id": "9940",
+    "stop_name": "Tirutheri Sathya Nagar",
+    "stop_lat": 12.74971,
+    "stop_lon": 79.99782
+  },
+  "9992": {
+    "stop_id": "9992",
+    "stop_name": "Kilambakkam Bus Terminus",
+    "stop_lat": 12.87429,
+    "stop_lon": 80.07804
+  },
+  "9987": {
+    "stop_id": "9987",
+    "stop_name": "Urapakkam Or Ananthavalli School",
+    "stop_lat": 12.86206,
+    "stop_lon": 80.0737
+  },
+  "10011": {
+    "stop_id": "10011",
+    "stop_name": "M.G.R Nagar",
+    "stop_lat": 12.89215,
+    "stop_lon": 80.04019
+  },
+  "10015": {
+    "stop_id": "10015",
+    "stop_name": "Perungalathur Iraniyamman Temple",
+    "stop_lat": 12.89743,
+    "stop_lon": 80.0897
+  },
+  "10016": {
+    "stop_id": "10016",
+    "stop_name": "Perungalathur Iraniyamman Temple",
+    "stop_lat": 12.89753,
+    "stop_lon": 80.08927
+  },
+  "10046": {
+    "stop_id": "10046",
+    "stop_name": "Old Perungalathur Or Ambedkar Statue",
+    "stop_lat": 12.91911,
+    "stop_lon": 80.08356
+  },
+  "10082": {
+    "stop_id": "10082",
+    "stop_name": "Chennai One It Sez",
+    "stop_lat": 12.94997,
+    "stop_lon": 80.23394
+  },
+  "10086": {
+    "stop_id": "10086",
+    "stop_name": "Pallava Garden Bus Stop Or Dj Met School",
+    "stop_lat": 12.95174,
+    "stop_lon": 80.17144
+  },
+  "10097": {
+    "stop_id": "10097",
+    "stop_name": "Travellers Bangalow Or Pattunool Chatram",
+    "stop_lat": 12.95624,
+    "stop_lon": 79.94298
+  },
+  "10088": {
+    "stop_id": "10088",
+    "stop_name": "Pallava Garden Bus Stop Or Dj Met School",
+    "stop_lat": 12.95191,
+    "stop_lon": 80.17148
+  },
+  "10123": {
+    "stop_id": "10123",
+    "stop_name": "Pallavaram Or English Electrical",
+    "stop_lat": 12.97328,
+    "stop_lon": 80.15321
+  },
+  "10124": {
+    "stop_id": "10124",
+    "stop_name": "Pallavaram Or English Electrical",
+    "stop_lat": 12.97338,
+    "stop_lon": 80.15303
+  },
+  "10132": {
+    "stop_id": "10132",
+    "stop_name": "Tharamani Or Irtc Junction",
+    "stop_lat": 12.9813,
+    "stop_lon": 80.24271
+  },
+  "10133": {
+    "stop_id": "10133",
+    "stop_name": "Tharamani Or Irtc Junction",
+    "stop_lat": 12.98143,
+    "stop_lon": 80.2427
+  },
+  "10141": {
+    "stop_id": "10141",
+    "stop_name": "Anakaputhur",
+    "stop_lat": 12.98509,
+    "stop_lon": 80.12315
+  },
+  "10140": {
+    "stop_id": "10140",
+    "stop_name": "Anakaputhur",
+    "stop_lat": 12.98506,
+    "stop_lon": 80.12315
+  },
+  "10154": {
+    "stop_id": "10154",
+    "stop_name": "Adyar (Depot)",
+    "stop_lat": 12.99683,
+    "stop_lon": 80.25611
+  },
+  "10155": {
+    "stop_id": "10155",
+    "stop_name": "Adyar (Depot)",
+    "stop_lat": 12.99697,
+    "stop_lon": 80.25696
+  },
+  "10157": {
+    "stop_id": "10157",
+    "stop_name": "Pillayar Kovil Or Manancheri",
+    "stop_lat": 12.99791,
+    "stop_lon": 80.10377
+  },
+  "10158": {
+    "stop_id": "10158",
+    "stop_name": "Kundrathur Or Thandalam",
+    "stop_lat": 12.99801,
+    "stop_lon": 80.0976
+  },
+  "10159": {
+    "stop_id": "10159",
+    "stop_name": "Pillayar Kovil Or Manancheri",
+    "stop_lat": 12.99805,
+    "stop_lon": 80.1036
+  },
+  "10160": {
+    "stop_id": "10160",
+    "stop_name": "Kundrathur Or Thandalam",
+    "stop_lat": 12.99806,
+    "stop_lon": 80.09764
+  },
+  "10165": {
+    "stop_id": "10165",
+    "stop_name": "Alandur Metro",
+    "stop_lat": 13.00375,
+    "stop_lon": 80.20073
+  },
+  "10166": {
+    "stop_id": "10166",
+    "stop_name": "Alandur Metro",
+    "stop_lat": 13.00421,
+    "stop_lon": 80.20129
+  },
+  "10161": {
+    "stop_id": "10161",
+    "stop_name": "Guindy Padavettamman Kovil",
+    "stop_lat": 12.99957,
+    "stop_lon": 80.21442
+  },
+  "10185": {
+    "stop_id": "10185",
+    "stop_name": "Ekkattuthangal Or Ambal Nagar",
+    "stop_lat": 13.01731,
+    "stop_lon": 80.20545
+  },
+  "10190": {
+    "stop_id": "10190",
+    "stop_name": "Ekkattuthangal Or Ambal Nagar",
+    "stop_lat": 13.01874,
+    "stop_lon": 80.20623
+  },
+  "10196": {
+    "stop_id": "10196",
+    "stop_name": "Saidapet Veterinary Hospital Or Raja Hostel",
+    "stop_lat": 13.02515,
+    "stop_lon": 80.22976
+  },
+  "10225": {
+    "stop_id": "10225",
+    "stop_name": "Duraiswamy Subway Or Pothys",
+    "stop_lat": 13.04071,
+    "stop_lon": 80.23098
+  },
+  "10235": {
+    "stop_id": "10235",
+    "stop_name": "Alwar Thirunagar",
+    "stop_lat": 13.04428,
+    "stop_lon": 80.18492
+  },
+  "10236": {
+    "stop_id": "10236",
+    "stop_name": "Alwar Thirunagar",
+    "stop_lat": 13.04439,
+    "stop_lon": 80.18475
+  },
+  "10238": {
+    "stop_id": "10238",
+    "stop_name": "Poonamallee Municipality Or Kumananchavadi",
+    "stop_lat": 13.04512,
+    "stop_lon": 80.1156
+  },
+  "10248": {
+    "stop_id": "10248",
+    "stop_name": "N.K.T Girls High School",
+    "stop_lat": 13.05231,
+    "stop_lon": 80.27503
+  },
+  "10249": {
+    "stop_id": "10249",
+    "stop_name": "N.K.T Girls High School",
+    "stop_lat": 13.05242,
+    "stop_lon": 80.27501
+  },
+  "10253": {
+    "stop_id": "10253",
+    "stop_name": "Thousand Light Or U S Embassy",
+    "stop_lat": 13.05366,
+    "stop_lon": 80.25268
+  },
+  "10252": {
+    "stop_id": "10252",
+    "stop_name": "M.G.R Salai Nungambakkam Or Palm Grove",
+    "stop_lat": 13.05338,
+    "stop_lon": 80.24804
+  },
+  "10268": {
+    "stop_id": "10268",
+    "stop_name": "Maduravoyal Erikarai",
+    "stop_lat": 13.06118,
+    "stop_lon": 80.16452
+  },
+  "10269": {
+    "stop_id": "10269",
+    "stop_name": "Maduravoyal Erikarai",
+    "stop_lat": 13.06146,
+    "stop_lon": 80.16447
+  },
+  "10286": {
+    "stop_id": "10286",
+    "stop_name": "Tuberculosis Institude Or R T O Office Chetpet",
+    "stop_lat": 13.07148,
+    "stop_lon": 80.24916
+  },
+  "10287": {
+    "stop_id": "10287",
+    "stop_name": "Tuberculosis Institude Or R T O Office Chetpet",
+    "stop_lat": 13.07153,
+    "stop_lon": 80.24852
+  },
+  "10289": {
+    "stop_id": "10289",
+    "stop_name": "N.S.K Nagar Arumbakkam",
+    "stop_lat": 13.07499,
+    "stop_lon": 80.21648
+  },
+  "10290": {
+    "stop_id": "10290",
+    "stop_name": "N.S.K Nagar Arumbakkam",
+    "stop_lat": 13.07525,
+    "stop_lon": 80.21646
+  },
+  "10293": {
+    "stop_id": "10293",
+    "stop_name": "Arumbakkam P.H Road",
+    "stop_lat": 13.07661,
+    "stop_lon": 80.20359
+  },
+  "10302": {
+    "stop_id": "10302",
+    "stop_name": "M.G.R.Central",
+    "stop_lat": 13.08188,
+    "stop_lon": 80.27762
+  },
+  "10295": {
+    "stop_id": "10295",
+    "stop_name": "Egmore M.M.D.A",
+    "stop_lat": 13.07839,
+    "stop_lon": 80.26363
+  },
+  "10316": {
+    "stop_id": "10316",
+    "stop_name": "Payaigada Evening Bazar Road",
+    "stop_lat": 13.08564,
+    "stop_lon": 80.27978
+  },
+  "10320": {
+    "stop_id": "10320",
+    "stop_name": "Nehru Stadium Or Taluka Office",
+    "stop_lat": 13.08699,
+    "stop_lon": 80.26995
+  },
+  "10306": {
+    "stop_id": "10306",
+    "stop_name": "C.P.W.D Quarters",
+    "stop_lat": 13.08225,
+    "stop_lon": 80.19873
+  },
+  "10340": {
+    "stop_id": "10340",
+    "stop_name": "Loyer Square Or Univesity Club Minerva",
+    "stop_lat": 13.09319,
+    "stop_lon": 80.28601
+  },
+  "10345": {
+    "stop_id": "10345",
+    "stop_name": "Loyer Square Or Univesity Club Minerva",
+    "stop_lat": 13.09351,
+    "stop_lon": 80.28617
+  },
+  "10351": {
+    "stop_id": "10351",
+    "stop_name": "Ambattur I.T Park",
+    "stop_lat": 13.09489,
+    "stop_lon": 80.16983
+  },
+  "10357": {
+    "stop_id": "10357",
+    "stop_name": "Ambattur I.T Park",
+    "stop_lat": 13.09509,
+    "stop_lon": 80.17
+  },
+  "10386": {
+    "stop_id": "10386",
+    "stop_name": "Vallalar Nagar",
+    "stop_lat": 13.10627,
+    "stop_lon": 80.27991
+  },
+  "10387": {
+    "stop_id": "10387",
+    "stop_name": "Mangalapuram - Near Perambur",
+    "stop_lat": 13.10722,
+    "stop_lon": 80.24649
+  },
+  "10395": {
+    "stop_id": "10395",
+    "stop_name": "R.S.R.M Hospital",
+    "stop_lat": 13.10845,
+    "stop_lon": 80.28844
+  },
+  "10396": {
+    "stop_id": "10396",
+    "stop_name": "R.S.R.M Hospital",
+    "stop_lat": 13.10875,
+    "stop_lon": 80.288
+  },
+  "10389": {
+    "stop_id": "10389",
+    "stop_name": "Mangalapuram - Near Perambur",
+    "stop_lat": 13.10735,
+    "stop_lon": 80.24641
+  },
+  "10405": {
+    "stop_id": "10405",
+    "stop_name": "Sembiam Old Post Office",
+    "stop_lat": 13.11156,
+    "stop_lon": 80.23869
+  },
+  "10408": {
+    "stop_id": "10408",
+    "stop_name": "Sembiam Old Post Office",
+    "stop_lat": 13.112,
+    "stop_lon": 80.23824
+  },
+  "10420": {
+    "stop_id": "10420",
+    "stop_name": "70 Feet Road",
+    "stop_lat": 13.11774,
+    "stop_lon": 80.22831
+  },
+  "10421": {
+    "stop_id": "10421",
+    "stop_name": "70 Feet Road",
+    "stop_lat": 13.11783,
+    "stop_lon": 80.22835
+  },
+  "10430": {
+    "stop_id": "10430",
+    "stop_name": "Avadi Bus Terminus",
+    "stop_lat": 13.11921,
+    "stop_lon": 80.09954
+  },
+  "10441": {
+    "stop_id": "10441",
+    "stop_name": "Oragadam O.T",
+    "stop_lat": 13.1243,
+    "stop_lon": 80.15091
+  },
+  "10440": {
+    "stop_id": "10440",
+    "stop_name": "Oragadam O.T",
+    "stop_lat": 13.12406,
+    "stop_lon": 80.15095
+  },
+  "10455": {
+    "stop_id": "10455",
+    "stop_name": "Padma Nagar Or Giriraj Nagar",
+    "stop_lat": 13.12839,
+    "stop_lon": 80.21618
+  },
+  "10456": {
+    "stop_id": "10456",
+    "stop_name": "Apollo Or Cholera Hospital",
+    "stop_lat": 13.12848,
+    "stop_lon": 80.29052
+  },
+  "10458": {
+    "stop_id": "10458",
+    "stop_name": "Padma Nagar Or Giriraj Nagar",
+    "stop_lat": 13.12859,
+    "stop_lon": 80.21608
+  },
+  "10466": {
+    "stop_id": "10466",
+    "stop_name": "Maya Hospital",
+    "stop_lat": 13.13201,
+    "stop_lon": 80.21235
+  },
+  "10469": {
+    "stop_id": "10469",
+    "stop_name": "Kallikuppam Kovil",
+    "stop_lat": 13.13223,
+    "stop_lon": 80.16984
+  },
+  "10468": {
+    "stop_id": "10468",
+    "stop_name": "Kallikuppam Kovil",
+    "stop_lat": 13.13201,
+    "stop_lon": 80.16954
+  },
+  "10494": {
+    "stop_id": "10494",
+    "stop_name": "Thirumal Srinivas Nagar Or Balaji Nagar",
+    "stop_lat": 13.14374,
+    "stop_lon": 80.20471
+  },
+  "10495": {
+    "stop_id": "10495",
+    "stop_name": "Thirumal Srinivas Nagar Or Balaji Nagar",
+    "stop_lat": 13.14411,
+    "stop_lon": 80.2048
+  },
+  "10513": {
+    "stop_id": "10513",
+    "stop_name": "Kathirvedu Bypass Or Cycgle Shop",
+    "stop_lat": 13.15341,
+    "stop_lon": 80.20838
+  }
+}
